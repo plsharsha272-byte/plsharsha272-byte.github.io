@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luxurious Profile Portfolio — Pilli Lalith Sriharsha</title>
+  <title>Luxurious Profile Portfolio</title>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Lucide Icons CDN -->
@@ -58,7 +58,6 @@
       background-color: #07090e;
       color: #94a3b8;
       font-family: "Times New Roman", Times, serif;
-      overflow-x: hidden;
     }
     .heading-font {
       font-family: "Bell MT", Baskerville, Georgia, serif;
@@ -87,13 +86,14 @@
 
   <!-- TOP HEADER & SEPARATE NAVIGATION DOCK -->
   <header class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur-md border-b border-slate-800/80">
+    <!-- Brand Header with 3-Line Menu Trigger Opposite Name -->
     <div class="max-w-6xl w-full mx-auto px-4 py-3 flex items-center justify-between">
       <div class="flex items-center space-x-2.5">
         <div class="w-8 h-8 rounded-full border border-gold/60 flex items-center justify-center bg-gold/10 shadow-[0_0_10px_rgba(212,175,55,0.2)]">
           <span class="heading-font text-gold font-bold text-[11px] tracking-wider">PLS</span>
         </div>
         <div class="flex flex-col">
-          <span class="heading-font text-white font-bold tracking-wider text-sm leading-tight">Pilli Lalith Sriharsha</span>
+          <span class="heading-font text-white font-bold tracking-wider text-sm leading-tight">P. L. Sriharsha</span>
           <span class="text-[11px] tracking-wider text-slate-300 heading-font font-bold italic">Luxurious Portfolio</span>
         </div>
       </div>
@@ -108,12 +108,12 @@
 
     <!-- Right-Side Navigation Drawer & Backdrop -->
     <div id="nav-drawer-backdrop" onclick="closeNavDrawer()" class="fixed inset-0 z-[80] bg-black/75 backdrop-blur-md hidden transition-opacity"></div>
-    <aside id="nav-drawer" class="fixed top-0 right-0 z-[85] h-full w-80 max-w-[88vw] bg-[#090d14]/95 backdrop-blur-xl opacity-100 border-l border-slate-700/90 shadow-[0_0_50px_rgba(0,0,0,0.95)] translate-x-full transition-transform duration-300 flex flex-col justify-between p-5">
+    <aside id="nav-drawer" class="fixed top-0 right-0 z-[85] h-full w-80 max-w-[88vw] bg-[#090d14]/92 backdrop-blur-xl opacity-100 border-l border-slate-700/90 shadow-[0_0_50px_rgba(0,0,0,0.95)] translate-x-full transition-transform duration-300 flex flex-col justify-between p-5">
       <div class="space-y-6">
         <div class="flex items-start justify-between border-b border-slate-800/80 pb-4">
           <div>
             <h2 class="heading-font text-white text-lg font-bold tracking-wide">Navigation Menu</h2>
-            <p class="text-xs text-slate-400 italic heading-font mt-0.5">Pilli Lalith Sriharsha • Portfolio</p>
+            <p class="text-xs text-slate-400 italic heading-font mt-0.5">P. L. Sriharsha • Portfolio</p>
           </div>
           <button onclick="closeNavDrawer()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/70 transition-colors cursor-pointer" aria-label="Close Navigation Menu">
             <i data-lucide="x" class="w-5 h-5"></i>
@@ -150,7 +150,7 @@
 
       <div class="border-t border-slate-800/80 pt-4 text-[11px] text-slate-400 heading-font flex items-center justify-between">
         <span>Luxurious Portfolio</span>
-        <span class="text-gold">Pilli Lalith Sriharsha</span>
+        <span class="text-gold">P. L. Sriharsha</span>
       </div>
     </aside>
   </header>
@@ -160,7 +160,9 @@
 
     <!-- ================= TAB 1: HOME ================= -->
     <section id="content-home" class="tab-content block space-y-10">
+      <!-- HERO SECTION WITH EXECUTIVE PORTRAIT -->
       <div class="flex flex-col-reverse lg:flex-row items-center lg:items-start justify-between gap-8 pt-2">
+        <!-- Hero Text Content -->
         <div class="flex-1 space-y-4 text-center lg:text-left">
           <h1 class="heading-font text-4xl sm:text-5xl lg:text-[54px] font-bold text-white tracking-wide leading-tight">
             Pilli Lalith Sriharsha
@@ -174,10 +176,13 @@
           </p>
         </div>
 
-        <!-- Executive Portrait Frame -->
+        <!-- Executive Portrait Frame with Gold/Ice Ambient Glow -->
         <div class="flex-shrink-0 flex flex-col items-center">
-          <div class="relative group cursor-pointer" onclick="openFullscreenModal('1H2_orAsSBakIghb6aG9lL4KkYGE9Hq-4')">
+          <div class="relative group cursor-pointer">
+            <!-- Ambient Glow Effect -->
             <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-gold/40 via-amber-500/20 to-ice/30 blur-lg opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"></div>
+
+            <!-- Portrait Container with Frame Hover Effect -->
             <div class="relative w-56 h-64 sm:w-64 sm:h-72 rounded-2xl overflow-hidden border-2 border-gold/70 bg-deepNavy shadow-[0_0_35px_rgba(212,175,55,0.25)] group-hover:border-gold group-hover:shadow-[0_0_45px_rgba(212,175,55,0.45)] group-hover:-translate-y-1 transition-all duration-500 flex flex-col items-center justify-center">
               <img
                 id="executive-photo"
@@ -186,7 +191,7 @@
                 class="w-full h-full object-cover object-top"
                 loading="lazy"
                 referrerpolicy="no-referrer"
-                onerror="handleImageFallback(this, '1H2_orAsSBakIghb6aG9lL4KkYGE9Hq-4', 'PLS')"
+                onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1H2_orAsSBakIghb6aG9lL4KkYGE9Hq-4&sz=w1000';"
               />
             </div>
           </div>
@@ -202,30 +207,39 @@
           <span class="text-xs text-slate-500 heading-font tracking-wider">Primary Contact Channels</span>
         </div>
 
+        <!-- TOUCHPOINT CARDS -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- 1. Phone Card (Gold) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-gold/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-gold">
                   <i data-lucide="phone" class="w-3.5 h-3.5"></i>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">DIRECT LINE</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  DIRECT LINE
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">Primary Phone</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">Native Mobile Dialer</p>
             </div>
             <div class="mt-4 pt-2.5 border-t border-slate-800/80">
-              <a href="tel:+919493471854" class="text-white hover:text-gold font-medium text-xs select-all transition-colors heading-font">+91 94934 71854</a>
+              <a href="tel:+919493471854" class="text-white hover:text-gold font-medium text-xs select-all transition-colors heading-font">
+                +91 94934 71854
+              </a>
             </div>
           </div>
 
+          <!-- 2. Direct Email Card (Ice Blue) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-ice/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-iceLight">
                   <i data-lucide="mail" class="w-3.5 h-3.5"></i>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">INQUIRY</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">
+                  INQUIRY
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">Direct Email</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">Verified Corporate Inbox</p>
@@ -238,13 +252,18 @@
             </div>
           </div>
 
+          <!-- 3. LinkedIn Card (Gold) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-gold/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-gold">
-                  <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.68 1.68 0 1 0 0-3.36 1.68 1.68 0 0 0 0 3.36M7.85 18.5V10.13H5.06v8.37h2.79z"/>
+                  </svg>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">NETWORK</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  NETWORK
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">Official LinkedIn</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">Executive Profile</p>
@@ -257,13 +276,16 @@
             </div>
           </div>
 
+          <!-- 4. Resume Card (Ice Blue) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-ice/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-iceLight">
                   <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">OFFICIAL CV</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">
+                  OFFICIAL CV
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">Resume</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">Curriculum Vitae</p>
@@ -276,13 +298,16 @@
             </div>
           </div>
 
+          <!-- 5. Website Card (Gold) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-gold/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-gold">
                   <i data-lucide="globe" class="w-3.5 h-3.5"></i>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">WEB HUB</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  WEB HUB
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">Official Website</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">Google Sites Hub</p>
@@ -295,13 +320,16 @@
             </div>
           </div>
 
+          <!-- 6. YouTube Channel Card (Ice Blue) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-ice/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-iceLight">
-                  <i data-lucide="youtube" class="w-3.5 h-3.5"></i>
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">MEDIA</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">
+                  MEDIA
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">YouTube Channel</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">Lalith Ambika Creations</p>
@@ -314,13 +342,16 @@
             </div>
           </div>
 
+          <!-- 7. Instagram Card (Gold) -->
           <div class="bg-cardBg p-4 rounded-xl border border-slate-800 flex flex-col justify-between hover:border-gold/40 transition-colors">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="w-7 h-7 rounded-lg bg-deepNavy border border-slate-700/60 flex items-center justify-center text-gold">
-                  <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                 </div>
-                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">SOCIAL</span>
+                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  SOCIAL
+                </span>
               </div>
               <h3 class="text-white font-semibold text-sm heading-font">Instagram</h3>
               <p class="text-xs text-slate-400 mt-0.5 heading-font">@_lalith_ambika_2808_</p>
@@ -382,6 +413,7 @@
       </div>
 
       <div class="relative border-l border-slate-800 ml-4 pl-6 space-y-10">
+        <!-- 1. FISSION LABS -->
         <div class="relative group">
           <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-gold border-4 border-obsidian"></div>
           <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-gold/40 transition-colors space-y-4">
@@ -400,76 +432,148 @@
             </div>
 
             <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
-              Orchestrated end-to-end corporate infrastructure, strategic workplace administration, and high-standard site operations within a fast-paced IT ecosystem. Spearheaded cross-functional vendor ecosystems, maintenance frameworks, perimeter security, hospitality workflows, asset inventories, and statutory compliance.
+              Orchestrated end-to-end corporate infrastructure, strategic workplace administration, and high-standard site operations to cultivate an agile, secure, and impeccably maintained enterprise environment within a fast-paced IT ecosystem. Spearheaded cross-functional vendor ecosystems and external service partnerships, while commanding comprehensive office maintenance frameworks, perimeter security, hospitality workflows, and institutional housekeeping protocols. Supervised extensive asset inventories and logistical lifecycles, ensuring uninterrupted resource readiness and high-efficiency operations across all corporate facilities. Championed daily employee administrative requirements, directed high-visibility corporate events and operational conventions, and enforced rigorous adherence to statutory workplace compliance, risk mitigation, and occupational safety benchmarks. This multifaceted mandate solidified my strategic governance, crisis resolution, and executive stakeholder communication—establishing a benchmark for operational excellence across demanding corporate landscapes.
             </p>
 
+            <div class="space-y-2 pt-1">
+              <h4 class="text-[10px] uppercase font-bold text-slate-400 tracking-wider heading-font">Key Responsibilities &amp; Highlights:</h4>
+              <ul class="text-[13px] text-slate-300 space-y-2 list-disc list-inside justified-text leading-relaxed">
+                <li>Directed end-to-end site facility operations and corporate administrative protocols, ensuring an agile, uninterrupted workplace ecosystem.</li>
+                <li>Governed multi-tier vendor partnerships, service level agreements (SLAs), maintenance frameworks, and infrastructural readiness across all workplace facilities.</li>
+                <li>Architected strict compliance documentation and audit registries, proactively resolving complex employee operational requests with zero operational lag.</li>
+                <li>Conferred the distinguished <strong>Service Excellence Award</strong> by Shri Murali Mohan Garu (presented via Shri P. V. Narasimha Rao Memorial Charitable Trust) in commendation of outstanding strategic governance as Facility Manager.</li>
+              </ul>
+            </div>
+
+            <!-- Felicitation Photo Thumbnail Preview & Navigation -->
             <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
               <div class="flex items-center gap-3 cursor-pointer group/img" onclick="openFullscreenModal('1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt')">
-                <div class="w-14 h-14 rounded-lg overflow-hidden border border-gold/50 flex-shrink-0">
+                <div class="w-14 h-14 rounded-lg overflow-hidden border border-gold/50 shadow-[0_0_10px_rgba(212,175,55,0.25)] flex-shrink-0 group-hover/img:scale-105 transition-transform">
                   <img
                     src="https://lh3.googleusercontent.com/d/1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt"
                     alt="Service Excellence Felicitation"
                     class="w-full h-full object-cover object-top"
                     loading="lazy"
                     referrerpolicy="no-referrer"
-                    onerror="handleImageFallback(this, '1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt', 'AWARD')"
+                    onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt&sz=w600';"
                   />
                 </div>
                 <div>
                   <p class="text-white font-semibold text-xs heading-font group-hover/img:text-gold transition-colors">Felicitation Ceremony Photo</p>
-                  <p class="text-[10px] text-goldLight heading-font">Tap to view full screen</p>
+                  <p class="text-[10px] text-goldLight heading-font flex items-center gap-1">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i> Tap to view full screen
+                  </p>
                 </div>
               </div>
 
-              <button onclick="navigateToHonorsItem('honors-facility-award')" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian transition-all flex items-center justify-center gap-2 cursor-pointer heading-font">
-                <i data-lucide="award" class="w-4 h-4"></i>
+              <!-- Direct Navigation Button to Honors Tab: Service Excellence Felicitation -->
+              <button onclick="navigateToHonorsItem('honors-facility-award')" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="award" class="w-4 h-4 text-gold group-hover:text-obsidian transition-colors"></i>
                 <span>View Service Excellence Felicitation</span>
-                <span>→</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
               </button>
             </div>
           </div>
         </div>
 
+        <!-- 2. POWER JEEVI SOFTWARE SOLUTIONS -->
         <div class="relative group">
           <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-ice border-4 border-obsidian"></div>
-          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-ice/40 transition-colors space-y-3">
-            <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Customer Support Executive</h3>
-            <p class="text-iceLight text-[15.5px] font-semibold heading-font">Power Jeevi Software Solutions • Guntur, Andhra Pradesh</p>
+          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-ice/40 transition-colors space-y-4">
+            <div class="flex flex-wrap justify-between items-start gap-2">
+              <div>
+                <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Customer Support Executive</h3>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-iceLight text-[15.5px] font-semibold tracking-wide heading-font">Power Jeevi Software Solutions</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-ice/70 inline"></i> Guntur, Andhra Pradesh
+                  </span>
+                </div>
+              </div>
+            </div>
+
             <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
-              Administered high-throughput customer engagement lifecycles, tier-1 query triage, CRM documentation, and cross-departmental escalation resolution concurrently with final-semester M.Sc. Computer Science research.
+              Administered high-throughput customer engagement lifecycles and operational data integrity pipelines, delivering rapid-response, client-centric technical solutions across omnichannel communication touchpoints including telephony and enterprise messaging. Managed tier-1 customer inquiries, diagnosed service bottlenecks, and synchronized cross-departmentally with technical and product development teams to ensure decisive dispute mitigation and superior user satisfaction benchmarks. Enforced meticulous digital documentation and audit registries for all client interactions, systematically eliminating transactional discrepancies while upholding high standards of patience, diplomatic communication, and quality assurance. Successfully balanced demanding, high-volume operational SLAs with poise and composure concurrently with final-semester M.Sc. Computer Science postgraduate research—demonstrating superior multitasking agility, empathetic customer relationship management (CRM), and resilient problem-solving under tight operational deadlines.
             </p>
+
+            <div class="space-y-2 pt-1">
+              <h4 class="text-[10px] uppercase font-bold text-slate-400 tracking-wider heading-font">Key Responsibilities &amp; Highlights:</h4>
+              <ul class="text-[13px] text-slate-300 space-y-2 list-disc list-inside justified-text leading-relaxed">
+                <li>Supervised high-throughput operational data pipelines, systematic digital archiving, and daily information lifecycle management.</li>
+                <li>Orchestrated client query triage and priority issue resolution, establishing rapid turnaround standards and superior user satisfaction metrics.</li>
+                <li>Enforced meticulous validation protocols, ensuring 100% data integrity and service quality while concurrently spearheading dual operational responsibilities.</li>
+                <li>Successfully balanced demanding operational commitments on a part-time basis concurrently with final-semester M.Sc. Computer Science postgraduate research.</li>
+              </ul>
+            </div>
           </div>
         </div>
 
+        <!-- 3. P.S.R. & V.N. DAV EDUCATIONAL INSTITUTIONS -->
         <div class="relative group">
           <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-gold border-4 border-obsidian"></div>
-          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-gold/40 transition-colors space-y-3">
+          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-gold/40 transition-colors space-y-4">
             <div class="flex flex-wrap justify-between items-start gap-2">
               <div>
                 <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Administrative Executive</h3>
-                <p class="text-gold text-[15.5px] font-semibold heading-font">P.S.R. &amp; V.N. DAV Educational Institutions • Rajahmundry, AP</p>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-gold text-[15.5px] font-semibold tracking-wide heading-font">P.S.R. &amp; V.N. DAV Educational Institutions</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-gold/70 inline"></i> Rajahmundry, AP
+                  </span>
+                </div>
               </div>
-              <span class="text-[13px] text-gold bg-gold/10 px-3 py-1 rounded-full border border-gold/30 heading-font">Sep 2024 – Dec 2024</span>
+              <span class="text-[13px] text-gold bg-gold/10 px-3 py-1 rounded-full border border-gold/30 font-medium heading-font">September 2024 – December 2024</span>
             </div>
+
             <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
-              Steered institutional administrative governance, digitized record workflows, fee/ledger reconciliation, and payroll verification alongside the Lead Accountant.
+              Steered comprehensive institutional administrative governance, cross-departmental operations, and financial accounting support structures to uphold the uninterrupted functionality of an esteemed educational institution. Governed extensive student and personnel information systems, formulated official institutional documentation, and managed external regulatory correspondence with impeccable precision. Supervised fee collections, ledger reconciliations, and multi-tier compensation authorization schedules, cross-verifying financial reporting alongside the Lead Accountant and Computer Operators prior to administrative disallowance audits and disbursement runs. Leveraged this institutional environment to hone advanced organizational discipline, stringent data fidelity, and diplomatic stakeholder engagement across academic faculty, administrative staff, students, and parent communities.
             </p>
+
+            <div class="space-y-2 pt-1">
+              <h4 class="text-[10px] uppercase font-bold text-slate-400 tracking-wider heading-font">Key Responsibilities &amp; Highlights:</h4>
+              <ul class="text-[13px] text-slate-300 space-y-2 list-disc list-inside justified-text leading-relaxed">
+                <li>Spearheaded core institutional software ecosystems, leading seamless deployment and operational onboarding for modern digitized administrative workflows.</li>
+                <li>Consolidated, cross-examined, and reconciled high-stakes operational and financial reports from Computer Operators and the Lead Financial Accountant.</li>
+                <li>Administered multi-layer verification of compensation structures, statutory records, and authorization schedules prior to monthly institutional salary disbursement.</li>
+              </ul>
+            </div>
           </div>
         </div>
 
+        <!-- 4. ASCENT STAFFING SOLUTIONS -->
         <div class="relative group">
           <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-ice border-4 border-obsidian"></div>
-          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-ice/40 transition-colors space-y-3">
+          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 group-hover:border-ice/40 transition-colors space-y-4">
             <div class="flex flex-wrap justify-between items-start gap-2">
               <div>
                 <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Quality Analyst - Income Tax Verification (ITV) | Payroll Processor</h3>
-                <p class="text-iceLight text-[15.5px] font-semibold heading-font">Ascent Staffing Solutions • Rajahmundry, Andhra Pradesh</p>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-iceLight text-[15.5px] font-semibold tracking-wide heading-font">Ascent Staffing Solutions</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-ice/70 inline"></i> Rajahmundry, Andhra Pradesh
+                  </span>
+                </div>
               </div>
-              <span class="text-[13px] text-iceLight bg-ice/10 px-3 py-1 rounded-full border border-ice/30 heading-font">May 2023 – Mar 2024</span>
+              <span class="text-[13px] text-iceLight bg-ice/10 px-3 py-1 rounded-full border border-ice/30 font-medium heading-font">May 2023 – March 2024</span>
             </div>
+
             <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
-              Executed large-scale payroll cycles, second-level Income Tax Verification (ITV) audits, statutory compliance, and Power Pay-to-Java data migration workflows.
+              Executed large-scale corporate payroll cycles, statutory compliance governance, and rigorous second-level Income Tax Verification (ITV) audits across diverse enterprise client accounts within the Indian taxation framework. Computed and validated complex salary components, verified employee tax investment declarations (Chapter VI-A exemptions), deductions, and tax computations, ensuring 100% statutory precision and zero-variance audit sign-offs. Maintained strict fiscal confidentiality while handling sensitive employee financial records, successfully engineering database migration scripts that transmuted legacy Power Pay architectures into Java-based processing routines. Functioned as the prime escalation lead for resolving complex tax grievances, client payroll disputes, and regulatory reconciliations—demonstrating rigorous numerical accuracy, deep analytical acumen, and uncompromising data integrity in high-stakes financial environments.
             </p>
+
+            <div class="space-y-2 pt-1">
+              <h4 class="text-[10px] uppercase font-bold text-slate-400 tracking-wider heading-font">Key Responsibilities &amp; Highlights:</h4>
+              <ul class="text-[13px] text-slate-300 space-y-2 list-disc list-inside justified-text leading-relaxed">
+                <li>Calculated, validated, and disbursed high-volume corporate payroll runs, strictly maintaining statutory tax guidelines and SLA compliance.</li>
+                <li>Concurrently orchestrated end-to-end Payroll Operations and Income Tax Verifications (ITV), securing 100% on-time execution without compliance slippage.</li>
+                <li>Spearheaded enterprise data migration initiatives, successfully transmuting legacy Power Pay data architectures into Java-based processing pipelines.</li>
+                <li>Served as prime corporate escalation lead, resolving intricate tax compliance queries, client disputes, and critical payroll clarifications via multichannel engagement.</li>
+                <li>Commanded second-level Quality Assurance (QA) audits and definitive certification on institutional employee income tax files, enforcing zero-error benchmarks.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -482,25 +586,300 @@
         <p class="text-xs text-slate-400 mt-1 heading-font">Formal Education Qualifications &amp; Research Milestones</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 space-y-2">
-          <h3 class="heading-font text-white text-xl font-bold">M.Sc. Computer Science</h3>
-          <p class="text-gold text-sm heading-font">Government College (Autonomous), Rajahmundry • CGPA: 7.92</p>
-          <p class="text-xs text-slate-300 justified-text">Dec 2024 – Apr 2026 • Class Representative • AI &amp; NLP Capstone Research.</p>
+      <!-- ACADEMIC MILESTONES -->
+      <div class="relative border-l border-slate-800 ml-4 pl-6 space-y-8">
+        <!-- 1. M.Sc. Computer Science (Gold Accent) -->
+        <div class="relative group">
+          <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-gold border-4 border-obsidian"></div>
+          <div class="bg-cardBg p-5 rounded-xl border border-slate-800 group-hover:border-gold/40 transition-colors space-y-3">
+            <div class="flex flex-wrap justify-between items-start gap-2">
+              <div>
+                <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Master of Science in Computer Science (M.Sc.)</h3>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-gold text-[15.5px] font-semibold tracking-wide heading-font">Government College (Autonomous)</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-gold/70 inline"></i> Rajahmundry, Andhra Pradesh
+                  </span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[13px] text-gold bg-gold/10 px-2.5 py-0.5 rounded-full border border-gold/30 font-medium heading-font">CGPA: 7.92</span>
+                <span class="text-[13px] text-slate-400 bg-deepNavy px-2.5 py-0.5 rounded-full border border-slate-700/60 heading-font">Dec 2024 – Apr 2026</span>
+              </div>
+            </div>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
+              Advanced postgraduate program specializing in computational architectures, deep neural networks, natural language processing, and statistical machine learning. Selected as Class Representative during M.Sc. tenure in recognition of proven team governance, communication, and departmental leadership. Successfully formulated master's research into an Artificial Intelligence and NLP publication.
+            </p>
+
+            <!-- District 1st Prize Photo Thumbnail Preview & Navigation Button -->
+            <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div class="flex items-center gap-3 cursor-pointer group/img" onclick="openFullscreenModal('1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92')">
+                <div class="w-14 h-14 rounded-lg overflow-hidden border border-ice/50 shadow-[0_0_10px_rgba(56,189,248,0.25)] flex-shrink-0 group-hover/img:scale-105 transition-transform bg-black/60">
+                  <img
+                    src="https://lh3.googleusercontent.com/d/1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92"
+                    alt="District 1st Prize Felicitation Preview"
+                    class="w-full h-full object-cover object-center"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92&sz=w600';"
+                  />
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-xs heading-font group-hover/img:text-iceLight transition-colors">District 1st Prize Award Ceremony</p>
+                  <p class="text-[10px] text-iceLight heading-font flex items-center gap-1">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i> Tap to view full screen
+                  </p>
+                </div>
+              </div>
+
+              <!-- Direct Navigation Button to Honors Tab: District 1st Prize Commendation -->
+              <button onclick="navigateToHonorsItem('honors-district-prize')" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian hover:shadow-[0_0_15px_rgba(56,189,248,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="trophy" class="w-4 h-4 text-iceLight group-hover:text-obsidian transition-colors"></i>
+                <span>View District 1st Prize Commendation</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
+              </button>
+            </div>
+          </div>
         </div>
-        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 space-y-2">
-          <h3 class="heading-font text-white text-xl font-bold">B.Sc. (MSCS)</h3>
-          <p class="text-iceLight text-sm heading-font">ABN &amp; PRR College of Science, Kovvur • CGPA: 7.4</p>
-          <p class="text-xs text-slate-300 justified-text">Jun 2019 – Apr 2022 • Mathematics, Statistics &amp; Computer Science.</p>
+
+        <!-- 2. B.Sc. MSCS (Ice Blue Accent) -->
+        <div class="relative group">
+          <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-ice border-4 border-obsidian"></div>
+          <div class="bg-cardBg p-5 rounded-xl border border-slate-800 group-hover:border-ice/40 transition-colors space-y-3">
+            <div class="flex flex-wrap justify-between items-start gap-2">
+              <div>
+                <h3 class="heading-font text-white text-[25px] font-bold leading-tight">B.Sc. Mathematics, Statistics &amp; Computer Science</h3>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-iceLight text-[15.5px] font-semibold tracking-wide heading-font">ABN &amp; PRR College of Science</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-ice/70 inline"></i> Kovvur, Andhra Pradesh
+                  </span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[13px] text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 font-medium heading-font">CGPA: 7.4</span>
+                <span class="text-[13px] text-slate-400 bg-deepNavy px-2.5 py-0.5 rounded-full border border-slate-700/60 heading-font">Jun 2019 – Apr 2022</span>
+              </div>
+            </div>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
+              Rigorous three-year undergraduate program providing foundational expertise across discrete mathematics, probability distribution models, statistical hypothesis testing, and object-oriented programming systems. Cultivated high-level computational acumen, algorithm design, and structured analytical problem-solving capabilities.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3. Intermediate MPC (Gold Accent) -->
+        <div class="relative group">
+          <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-gold border-4 border-obsidian"></div>
+          <div class="bg-cardBg p-5 rounded-xl border border-slate-800 group-hover:border-gold/40 transition-colors space-y-3">
+            <div class="flex flex-wrap justify-between items-start gap-2">
+              <div>
+                <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Intermediate (MPC - Mathematics, Physics, Chemistry)</h3>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-gold text-[15.5px] font-semibold tracking-wide heading-font">Sri Chaitanya Junior College</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-gold/70 inline"></i> Kovvur, Andhra Pradesh
+                  </span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[13px] text-gold bg-gold/10 px-2.5 py-0.5 rounded-full border border-gold/30 font-medium heading-font">CGPA: 7.76</span>
+                <span class="text-[13px] text-slate-400 bg-deepNavy px-2.5 py-0.5 rounded-full border border-slate-700/60 heading-font">Jun 2017 – Apr 2019</span>
+              </div>
+            </div>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
+              Intensive higher secondary pre-university education with primary focus on differential calculus, integral mathematics, analytical physics mechanics, and molecular chemical sciences, building core mathematical rigour and scientific methodology.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4. Secondary School Certificate (SSC) (Ice Blue Accent) -->
+        <div class="relative group">
+          <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-ice border-4 border-obsidian"></div>
+          <div class="bg-cardBg p-5 rounded-xl border border-slate-800 group-hover:border-ice/40 transition-colors space-y-3">
+            <div class="flex flex-wrap justify-between items-start gap-2">
+              <div>
+                <h3 class="heading-font text-white text-[25px] font-bold leading-tight">Secondary School Certificate (SSC)</h3>
+                <div class="flex items-center space-x-2 mt-0.5">
+                  <p class="text-iceLight text-[15.5px] font-semibold tracking-wide heading-font">Sri Chaitanya Techno School</p>
+                  <span class="text-slate-500 text-xs">•</span>
+                  <span class="text-slate-400 text-[10px] heading-font flex items-center gap-1">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-ice/70 inline"></i> Palakol, Andhra Pradesh
+                  </span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[13px] text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 font-medium heading-font">GPA: 8.5 (Class 2nd Rank)</span>
+                <span class="text-[13px] text-slate-400 bg-deepNavy px-2.5 py-0.5 rounded-full border border-slate-700/60 heading-font">2017</span>
+              </div>
+            </div>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed pt-2 border-t border-slate-800/80">
+              Foundational schooling completed with a high-standing 8.5 GPA, securing <strong>Class 2nd Rank</strong> in the final board examinations and proudly serving as <strong>Class Representative (CR)</strong>, developing early student leadership, discipline, theoretical sciences, and analytical reasoning.
+            </p>
+          </div>
         </div>
       </div>
 
-      <div class="bg-cardBg p-6 rounded-xl border border-gold/30 space-y-3">
-        <h3 class="heading-font text-white text-xl font-bold">Published Research Highlights</h3>
-        <ul class="list-disc list-inside text-sm text-slate-300 space-y-2">
-          <li><strong>LSTM-Based Deep Learning Approach for Sentiment Classification of Flipkart Reviews</strong> — GJETA (Vol. 27, May 2026; 96.94% accuracy).</li>
-          <li><strong>Gut Analysis of Fish Using Silver Nanoparticles</strong> — IJSREM (Vol. 10, Issue 09, Sep 2026; Sole Author).</li>
-        </ul>
+      <!-- NESTED PROJECTS SECTION UNDER EDUCATION -->
+      <div class="pt-6 space-y-4">
+        <div class="border-b border-slate-800 pb-2">
+          <h3 class="heading-font text-2xl text-white font-semibold">Projects &amp; Published Research</h3>
+          <p class="text-xs text-slate-400 heading-font tracking-wide">Peer-reviewed publications, deep neural architectures, and bio-nanotechnology research</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Project 1: Published Research (Gold) -->
+          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                  Published Deep Learning Research
+                </span>
+                <span class="text-[13px] text-gold heading-font font-medium">96.94% Accuracy</span>
+              </div>
+              <h4 class="heading-font text-white text-[20px] font-bold leading-tight">LSTM-Based Deep Learning Approach for Sentiment Classification of Flipkart Reviews</h4>
+              <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2.5">
+                Engineered a TensorFlow/Keras Long Short-Term Memory (LSTM) recurrent neural network architecture for multi-class sentiment classification on a corpus of 21,904 consumer reviews. Implemented advanced NLP preprocessing including tokenization, stop-word reduction, and stemming to achieve 96.94% validation accuracy, successfully published in an AI &amp; NLP research forum.
+              </p>
+              <ul class="text-[13px] text-slate-300 space-y-1.5 list-disc list-inside justified-text leading-relaxed">
+                <li>End-to-end NLP data pipeline: tokenization, stop-word elimination, stemming, and dataset cleaning.</li>
+                <li>Hyperparameter-tuned recurrent network capturing long-range contextual dependencies.</li>
+                <li>Published in Global Journal of Engineering and Technology Advances (GJETA), Vol. 27, May 2026 (doi: 10.30574/gjeta.2026.27.1.0099).</li>
+              </ul>
+            </div>
+
+            <!-- Action 1: ResearchGate Repository Button -->
+            <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-lg overflow-hidden border border-gold/40 bg-deepNavy flex items-center justify-center text-gold shadow-[0_0_10px_rgba(212,175,55,0.25)] flex-shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.54 0c1.356 0 2.46 1.104 2.46 2.472v19.056c0 1.368-1.104 2.472-2.46 2.472H4.46A2.466 2.466 0 0 1 2 21.528V2.472C2 1.104 3.104 0 4.46 0h15.08zM8.71 14.282c-.85 0-1.54.67-1.54 1.524 0 .84.69 1.51 1.54 1.51.84 0 1.53-.67 1.53-1.51 0-.854-.69-1.524-1.53-1.524zm0-2.333c2.14 0 3.86 1.733 3.86 3.857 0 2.138-1.72 3.858-3.86 3.858-2.126 0-3.856-1.72-3.856-3.858 0-2.124 1.73-3.857 3.856-3.857zm7.5 5.516v-2.02c0-1.874-.99-2.906-2.52-2.906-1.24 0-1.8.69-2.12 1.18v-1.02h-2.28v7.94h2.36v-4.14c0-.98.37-1.95 1.63-1.95 1.25 0 1.29 1.16 1.29 2.01v4.08h2.36v-3.17z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-xs heading-font">ResearchGate Repository</p>
+                  <p class="text-[10px] text-goldLight heading-font tracking-wide">Peer-Reviewed Article</p>
+                </div>
+              </div>
+
+              <a href="https://www.researchgate.net/publication/404263504_LSTM-based_deep_learning_framework_for_sentiment_classification_of_Flipkart_product_Reviews" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="file-text" class="w-4 h-4 text-gold group-hover:text-obsidian transition-colors"></i>
+                <span>View Published Paper on ResearchGate</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
+              </a>
+            </div>
+
+            <!-- Action 2: Publication Certificate Modal -->
+            <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div class="flex items-center gap-3 cursor-pointer group/img" onclick="openFullscreenModal('1nwvHjMAQDvI1NGh2-andnAzfTpUvJsCj')">
+                <div class="w-12 h-12 rounded-lg overflow-hidden border border-gold/50 shadow-[0_0_10px_rgba(212,175,55,0.25)] flex-shrink-0 group-hover/img:scale-105 transition-transform bg-black/60">
+                  <img
+                    src="https://lh3.googleusercontent.com/d/1nwvHjMAQDvI1NGh2-andnAzfTpUvJsCj"
+                    alt="Publication Certificate Preview"
+                    class="w-full h-full object-cover object-center"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1nwvHjMAQDvI1NGh2-andnAzfTpUvJsCj&sz=w600';"
+                  />
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-xs heading-font group-hover/img:text-gold transition-colors">Publication Certificate</p>
+                  <p class="text-[10px] text-goldLight heading-font flex items-center gap-1">
+                    <i data-lucide="maximize-2" class="w-3 h-3 text-gold"></i> Tap to view full screen
+                  </p>
+                </div>
+              </div>
+
+              <button onclick="openFullscreenModal('1nwvHjMAQDvI1NGh2-andnAzfTpUvJsCj')" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="award" class="w-4 h-4 text-gold group-hover:text-obsidian transition-colors"></i>
+                <span>View Publication Certificate</span>
+                <span class="group-hover:scale-110 transition-transform">⛶</span>
+              </button>
+            </div>
+
+            <div class="pt-2.5 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex justify-between">
+              <span>Deep Learning / NLP</span>
+              <span class="text-gold">M.Sc. Capstone Research</span>
+            </div>
+          </div>
+
+          <!-- Project 2: Published Nano-Biotechnology Research (Ice Blue) -->
+          <div class="bg-cardBg p-6 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded border border-ice/30 heading-font">
+                  Published Nano-Biotechnology Research
+                </span>
+                <span class="text-[13px] text-iceLight heading-font font-medium">SJIF: 8.659</span>
+              </div>
+              <h4 class="heading-font text-white text-[20px] font-bold leading-tight">Gut Analysis of Fish Using Silver Nanoparticles</h4>
+              <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2.5">
+                Sole-authored peer-reviewed research analyzing the biological interactions of silver nanoparticles (AgNPs, 1–100 nm) on the gastrointestinal ecosystem of <em>Danio rerio</em> (Zebrafish). Evaluated concentration-dependent impacts on gut microbiota diversity, digestive protease enzyme activity, antioxidant responses (CAT, SOD, GSH), and intestinal mucosal morphology for sustainable aquaculture applications.
+              </p>
+              <ul class="text-[13px] text-slate-300 space-y-1.5 list-disc list-inside justified-text leading-relaxed">
+                <li>Chemical reduction synthesis and optical/microscopic characterization (UV-Vis, TEM, Particle Size) of 1–100 nm AgNPs.</li>
+                <li>Assessed 16S rRNA gut microbial profile shifts, digestive enzyme kinetics, and tissue oxidative stress markers.</li>
+                <li>Published in International Journal of Scientific Research in Engineering and Management (IJSREM), Vol. 10, Issue 09, Sep 2026 (DOI: 10.55041/IJSREM67299).</li>
+              </ul>
+            </div>
+
+            <!-- Action 1: ResearchGate Repository Button -->
+            <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-lg overflow-hidden border border-ice/40 bg-deepNavy flex items-center justify-center text-iceLight shadow-[0_0_10px_rgba(56,189,248,0.25)] flex-shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.54 0c1.356 0 2.46 1.104 2.46 2.472v19.056c0 1.368-1.104 2.472-2.46 2.472H4.46A2.466 2.466 0 0 1 2 21.528V2.472C2 1.104 3.104 0 4.46 0h15.08zM8.71 14.282c-.85 0-1.54.67-1.54 1.524 0 .84.69 1.51 1.54 1.51.84 0 1.53-.67 1.53-1.51 0-.854-.69-1.524-1.53-1.524zm0-2.333c2.14 0 3.86 1.733 3.86 3.857 0 2.138-1.72 3.858-3.86 3.858-2.126 0-3.856-1.72-3.856-3.858 0-2.124 1.73-3.857 3.856-3.857zm7.5 5.516v-2.02c0-1.874-.99-2.906-2.52-2.906-1.24 0-1.8.69-2.12 1.18v-1.02h-2.28v7.94h2.36v-4.14c0-.98.37-1.95 1.63-1.95 1.25 0 1.29 1.16 1.29 2.01v4.08h2.36v-3.17z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-xs heading-font">ResearchGate Repository</p>
+                  <p class="text-[10px] text-iceLight heading-font tracking-wide">Peer-Reviewed Article</p>
+                </div>
+              </div>
+
+              <a href="https://www.researchgate.net/publication/414327168_Gut_Analysis_of_Fish_Using_Silver_Nanoparticles" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian hover:shadow-[0_0_15px_rgba(56,189,248,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="file-text" class="w-4 h-4 text-iceLight group-hover:text-obsidian transition-colors"></i>
+                <span>View Published Paper on ResearchGate</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
+              </a>
+            </div>
+
+            <!-- Action 2: Publication Certificate Modal -->
+            <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div class="flex items-center gap-3 cursor-pointer group/img" onclick="openFullscreenModal('1xKILs8zhV8r6z6FgFlnsjHzlW4VzWRPd')">
+                <div class="w-12 h-12 rounded-lg overflow-hidden border border-ice/50 shadow-[0_0_10px_rgba(56,189,248,0.25)] flex-shrink-0 group-hover/img:scale-105 transition-transform bg-black/60">
+                  <img
+                    src="https://lh3.googleusercontent.com/d/1xKILs8zhV8r6z6FgFlnsjHzlW4VzWRPd"
+                    alt="Publication Certificate Preview"
+                    class="w-full h-full object-cover object-center"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1xKILs8zhV8r6z6FgFlnsjHzlW4VzWRPd&sz=w600';"
+                  />
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-xs heading-font group-hover/img:text-iceLight transition-colors">Publication Certificate</p>
+                  <p class="text-[10px] text-iceLight heading-font flex items-center gap-1">
+                    <i data-lucide="maximize-2" class="w-3 h-3 text-ice"></i> Tap to view full screen
+                  </p>
+                </div>
+              </div>
+
+              <button onclick="openFullscreenModal('1xKILs8zhV8r6z6FgFlnsjHzlW4VzWRPd')" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian hover:shadow-[0_0_15px_rgba(56,189,248,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="award" class="w-4 h-4 text-iceLight group-hover:text-obsidian transition-colors"></i>
+                <span>View Publication Certificate</span>
+                <span class="group-hover:scale-110 transition-transform">⛶</span>
+              </button>
+            </div>
+
+            <div class="pt-2.5 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex justify-between">
+              <span>Bio-Nanotechnology / Aquaculture</span>
+              <span class="text-iceLight">Sole Author Research</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -508,97 +887,865 @@
     <section id="content-honors" class="tab-content hidden space-y-8">
       <div class="border-b border-slate-800 pb-3">
         <h2 class="heading-font text-2xl md:text-3xl text-white font-semibold">Honors &amp; Felicitations</h2>
-        <p class="text-xs text-slate-400 mt-1 heading-font">Prestigious state felicitations and ceremonial recognitions</p>
+        <p class="text-xs text-slate-400 mt-1 heading-font">Prestigious state felicitations, executive leadership commendations, and ceremonial recognitions</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div id="honors-facility-award" class="bg-cardBg p-5 rounded-xl border border-slate-800 space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="text-[10px] uppercase font-bold text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">Service Excellence</span>
-            <i data-lucide="award" class="w-4 h-4 text-gold"></i>
+        <!-- 1. Service Excellence Award (Gold) with Full-Width Ceremonial Photo -->
+        <div id="honors-facility-award" class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all duration-500 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Service Excellence
+              </span>
+              <i data-lucide="award" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold text-center">Service Excellence Award — Facility Manager</h3>
+
+            <!-- Full-Display High-Resolution Photo Container -->
+            <div class="relative w-full rounded-xl overflow-hidden border border-gold/40 bg-black/60 shadow-[0_0_20px_rgba(212,175,55,0.2)] group cursor-pointer" onclick="openFullscreenModal('1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt')">
+              <div class="w-full h-64 sm:h-80 md:h-96 flex items-center justify-center bg-black/80">
+                <img
+                  id="honors-award-photo"
+                  src="https://lh3.googleusercontent.com/d/1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt"
+                  alt="Service Excellence Award Felicitation"
+                  class="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt&sz=w1600';"
+                />
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity flex items-end p-3.5">
+                <span class="text-xs text-goldLight font-medium flex items-center gap-1.5 bg-black/60 px-3 py-1.5 rounded-full border border-gold/40 backdrop-blur-sm heading-font">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-gold"></i> Tap to view full screen
+                </span>
+              </div>
+            </div>
+
+            <!-- Complete Detailed Official Felicitation Citation -->
+            <div class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-3 space-y-3 font-times">
+              <p>
+                The Annual Felicitation Ceremony was held on June 2026 at the prestigious Ravindra Bharathi, Hyderabad. Organized by the <strong>Shri P. V. Narasimha Rao Memorial Charitable Trust</strong>, the event brought together distinguished dignitaries and professionals to recognize excellence, dedication, and outstanding service across various fields.
+              </p>
+              <p>
+                Receiving the <strong>Service Excellence Award</strong> at the prestigious Annual Felicitation Ceremony held on June 2026 at Ravindra Bharathi Stadium, Gajwel, Hyderabad, is one of the most significant milestones in my professional journey. The ceremony was organized by the Shri P. V. Narasimha Rao Memorial Charitable Trust, a renowned organization that celebrates excellence, dedication, and meaningful contributions across various fields of public service, education, and professional leadership.
+              </p>
+              <p>
+                After successfully completing my Master of Science (M.Sc.) in Computer Science, I had the privilege of representing <strong>Fission Labs Pvt. Ltd.</strong>, Jubilee Hills, Hyderabad, as a Facility Manager for this prestigious event. Being entrusted with responsibilities at such a high-profile ceremony reflected the confidence my organization placed in my professionalism, commitment, and the ability to manage large-scale operations with precision.
+              </p>
+              <p>
+                The event was graced by the Hon'ble Governor of Telangana – <strong>"Shri Shiv Pratap Shukla Garu"</strong> and attended by <strong>"Shri Murali Mohan Garu"</strong>, one of Telugu cinema's most respected personalities, a distinguished producer, philanthropist, and former Member of Parliament. Their presence elevated the significance of the occasion, making it a platform that recognized individuals who demonstrated exceptional dedication and excellence in their respective responsibilities.
+              </p>
+              <p>
+                As the Facility Manager representing Fission Labs Pvt. Ltd., I was responsible for ensuring the seamless execution of venue operations and end-to-end facility management throughout the event. My responsibilities included coordinating operational activities, managing guest movement, overseeing hospitality support, supervising logistics, maintaining venue readiness, and ensuring that every aspect of the ceremony was executed with the highest standards of professionalism. Every responsibility required careful planning, effective coordination, quick decision-making, and the ability to perform efficiently under pressure.
+              </p>
+              <p>
+                Managing an event of this magnitude demanded attention to detail, discipline, teamwork, and a proactive approach to solving challenges before they could affect the event. I successfully ensured that all operational services were delivered smoothly, creating a well-organized environment for dignitaries, guests, organizers, and participants. My contribution played an important role in the successful execution of the ceremony without operational disruptions.
+              </p>
+              <p>
+                In appreciation of my dedication, reliability, and exceptional service, I was presented with the <strong>Service Excellence Award</strong> by the Shri P. V. Narasimha Rao Memorial Charitable Trust. Receiving this honour on the stage of Ravindra Bharathi, in the presence of such eminent personalities, was an unforgettable moment of pride and a recognition of my commitment to delivering excellence in every responsibility entrusted to me.
+              </p>
+              <p>
+                This achievement reflects more than an award—it represents my professional values of leadership, accountability, operational excellence, teamwork, and service-oriented commitment. It stands as a testament to my ability to represent my organization with integrity, manage high-responsibility assignments with confidence, and consistently deliver quality outcomes in demanding professional environments. This recognition continues to inspire me to pursue higher standards of excellence and make a meaningful impact through dedication, discipline, and continuous growth.
+              </p>
+            </div>
+
+            <!-- Exclusive Ceremonial Event Moments Archive Button -->
+            <div class="pt-3 border-t border-slate-800/80">
+              <button onclick="openEventGalleryModal('facility-manager')" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-gradient-to-r from-gold/20 via-amber-500/15 to-gold/20 text-gold border border-gold/40 hover:border-gold hover:bg-gold hover:text-obsidian hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="camera" class="w-4 h-4 text-gold group-hover:text-obsidian transition-colors"></i>
+                <span>View Ceremonial Event Moments Archive</span>
+                <span class="group-hover:scale-125 transition-transform">⛶</span>
+              </button>
+            </div>
           </div>
-          <h3 class="heading-font text-white text-lg font-bold text-center">Service Excellence Award — Facility Manager</h3>
-          <div class="w-full h-64 rounded-xl overflow-hidden border border-gold/40 bg-black/80 cursor-pointer" onclick="openFullscreenModal('1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt')">
-            <img
-              src="https://lh3.googleusercontent.com/d/1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt"
-              alt="Service Excellence Award"
-              class="w-full h-full object-contain"
-              loading="lazy"
-              referrerpolicy="no-referrer"
-              onerror="handleImageFallback(this, '1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt', 'AWARD')"
-            />
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>Awarded by Shri P.V. Narasimha Rao Memorial Trust</span>
+            <span class="text-gold font-medium">Ceremony Felicitation</span>
           </div>
-          <p class="justified-text text-xs text-slate-300 leading-relaxed">
-            Conferred at Ravindra Bharathi, Hyderabad (June 2026) under Shri P. V. Narasimha Rao Memorial Charitable Trust for end-to-end facility management and operational governance.
-          </p>
-          <button onclick="openEventGalleryModal('facility-manager')" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian transition-all cursor-pointer heading-font">
-            View Ceremonial Event Moments Archive ⛶
-          </button>
         </div>
 
-        <div id="honors-district-prize" class="bg-cardBg p-5 rounded-xl border border-slate-800 space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="text-[10px] uppercase font-bold text-iceLight bg-ice/10 px-2.5 py-0.5 rounded border border-ice/30 heading-font">District 1st Prize</span>
-            <i data-lucide="trophy" class="w-4 h-4 text-iceLight"></i>
+        <!-- 2. District 1st Prize - Highway Safety Month (Ice Blue) with Full-Width Ceremonial Photo -->
+        <div id="honors-district-prize" class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all duration-500 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                District 1st Prize
+              </span>
+              <i data-lucide="trophy" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold text-center">National Road Safety Awareness Program – 2025 (District 1st Prize)</h3>
+
+            <!-- Full-Display High-Resolution Photo Container -->
+            <div class="relative w-full rounded-xl overflow-hidden border border-ice/40 bg-black/60 shadow-[0_0_20px_rgba(56,189,248,0.2)] group cursor-pointer" onclick="openFullscreenModal('1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92')">
+              <div class="w-full h-64 sm:h-80 md:h-96 flex items-center justify-center bg-black/80">
+                <img
+                  id="honors-district-photo"
+                  src="https://lh3.googleusercontent.com/d/1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92"
+                  alt="District 1st Prize Award Ceremony"
+                  class="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92&sz=w1600';"
+                />
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity flex items-end p-3.5">
+                <span class="text-xs text-iceLight font-medium flex items-center gap-1.5 bg-black/60 px-3 py-1.5 rounded-full border border-ice/40 backdrop-blur-sm heading-font">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-iceLight"></i> Tap to view full screen
+                </span>
+              </div>
+            </div>
+
+            <!-- Complete Detailed Official Felicitation Citation -->
+            <div class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-3 space-y-3 font-times">
+              <p>
+                One of the most prestigious milestones in my academic and personal journey was securing the <strong>East Godavari District First Prize</strong> in the Elocution Competition during the <strong>National Road Safety Awareness Program – 2025</strong>. This achievement was accomplished while I was pursuing my Master of Science (M.Sc.) in Computer Science, reflecting my commitment to excelling not only in academics but also in communication, leadership, and public engagement.
+              </p>
+              <p>
+                The National Road Safety Awareness Program – 2025 was organized as part of the National Road Safety Awareness Month from 16 January 2025 to 15 February 2025 across East Godavari District. The initiative aimed to educate and inspire citizens, particularly students and young leaders, to promote responsible road usage, traffic discipline, and awareness about road safety through impactful educational activities and public speaking competitions.
+              </p>
+              <p>
+                Representing my institution, I participated in the Elocution Competition with a speech focused on the importance of road safety, civic responsibility, and creating a culture of awareness among the public. My presentation was appreciated for its clarity of thought, confident delivery, meaningful content, and the ability to communicate an important social message with conviction. Competing among participants from across the district, I was honored with the East Godavari District First Prize, making this achievement a proud moment in my educational journey.
+              </p>
+              <p>
+                Receiving this prestigious recognition from <strong>Ms. Prasanthi, IAS, District Collector &amp; District Magistrate, East Godavari District</strong>, was an unforgettable honor and a defining moment of my M.Sc. journey. The award symbolizes my dedication to continuous learning, effective communication, and the confidence to present ideas that can inspire awareness and positive social change.
+              </p>
+              <p>
+                As an M.Sc. Computer Science student, I strongly believe that true education extends beyond technical knowledge. It also includes the ability to communicate ideas effectively, lead with confidence, and contribute meaningfully to society. This accomplishment reflects my passion for public speaking, my commitment to personal and professional growth, and my determination to combine academic excellence with leadership and social responsibility.
+              </p>
+              <p>
+                This recognition continues to motivate me to pursue excellence in every opportunity, strengthen my communication and presentation skills, and represent my institution and community with confidence, integrity, and a spirit of service.
+              </p>
+            </div>
+
+            <!-- Exclusive Ceremonial Event Moments Archive Button for District 1st Prize -->
+            <div class="pt-3 border-t border-slate-800/80">
+              <button onclick="openEventGalleryModal('district-prize')" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-gradient-to-r from-ice/20 via-cyan-500/15 to-ice/20 text-iceLight border border-ice/40 hover:border-ice hover:bg-ice hover:text-obsidian hover:shadow-[0_0_20px_rgba(56,189,248,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+                <i data-lucide="camera" class="w-4 h-4 text-iceLight group-hover:text-obsidian transition-colors"></i>
+                <span>View Ceremonial Event Moments Archive</span>
+                <span class="group-hover:scale-125 transition-transform">⛶</span>
+              </button>
+            </div>
           </div>
-          <h3 class="heading-font text-white text-lg font-bold text-center">National Road Safety Awareness Program – 2025</h3>
-          <div class="w-full h-64 rounded-xl overflow-hidden border border-ice/40 bg-black/80 cursor-pointer" onclick="openFullscreenModal('1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92')">
-            <img
-              src="https://lh3.googleusercontent.com/d/1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92"
-              alt="District 1st Prize Award"
-              class="w-full h-full object-contain"
-              loading="lazy"
-              referrerpolicy="no-referrer"
-              onerror="handleImageFallback(this, '1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92', 'PRIZE')"
-            />
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>Presented by Ms. Prasanthi, IAS, District Collector &amp; DM</span>
+            <span class="text-iceLight">Ceremony Felicitation</span>
           </div>
-          <p class="justified-text text-xs text-slate-300 leading-relaxed">
-            Secured East Godavari District First Prize in Elocution, presented by Ms. Prasanthi, IAS, District Collector &amp; District Magistrate.
-          </p>
-          <button onclick="openEventGalleryModal('district-prize')" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian transition-all cursor-pointer heading-font">
-            View Ceremonial Event Moments Archive ⛶
-          </button>
         </div>
       </div>
     </section>
 
     <!-- ================= TAB 5: ACHIEVEMENTS ================= -->
-    <section id="content-achievements" class="tab-content hidden space-y-6">
+    <section id="content-achievements" class="tab-content hidden space-y-8">
       <div class="border-b border-slate-800 pb-3">
-        <h2 class="heading-font text-2xl md:text-3xl text-white font-semibold">Honors &amp; Recognized Achievements (27)</h2>
-        <p class="text-xs text-slate-400 mt-1 heading-font">Verified certifications, NPTEL/SWAYAM elites, national skills, and leadership honors</p>
+        <h2 class="heading-font text-2xl md:text-3xl text-white font-semibold">Honors &amp; Recognized Achievements</h2>
+        <p class="text-xs text-slate-400 mt-1 heading-font">Verified awards, governmental commendations, and institutional leadership honors</p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-300">
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">Service Excellence Award — Facility Manager (Fission Labs)</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">District 1st Prize — National Road Safety Awareness Program 2025</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">Government of Andhra Pradesh (D.A.P.C.U.) Commendation</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">Yoga Andhra 2025 Guinness World Record Participation</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">Published Textbook &amp; Copyright — LSTM Sentiment Classification</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">Published Paper — Gut Analysis of Fish Using Silver Nanoparticles</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">NPTEL Elite — Business Analytics &amp; Data Mining using R</div>
-        <div class="bg-cardBg p-4 rounded-xl border border-slate-800">NPTEL Elite — Business Analytics &amp; Text Mining using Python</div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Service Excellence
+              </span>
+              <i data-lucide="award" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Service Excellence Award — Facility Manager</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Conferred the esteemed Service Excellence Award by <strong>Shri Murali Mohan Garu</strong>, presented under the auspices of the <strong>Shri P. V. Narasimha Rao Memorial Charitable Trust</strong>, in commendation of outstanding operational governance, facility upkeep, and administrative execution.
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3 cursor-pointer group/img" onclick="openFullscreenModal('1jOsohPLFrXs7XTJaHRth5TPcrTUyWtZt')">
+              <div>
+                <p class="text-white font-semibold text-xs heading-font group-hover/img:text-gold transition-colors">Felicitation Ceremony Photo</p>
+                <p class="text-[10px] text-goldLight heading-font flex items-center gap-1">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Tap to view full screen
+                </p>
+              </div>
+            </div>
+
+            <button onclick="navigateToHonorsItem('honors-facility-award')" class="w-full sm:w-auto px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+              <i data-lucide="award" class="w-4 h-4 text-gold group-hover:text-obsidian transition-colors"></i>
+              <span>View Service Excellence Felicitation</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </button>
+          </div>
+
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>Awarded by Shri P.V. Narasimha Rao Memorial Trust</span>
+            <span class="text-gold font-medium">Ceremony Felicitation</span>
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                District 1st Prize
+              </span>
+              <i data-lucide="trophy" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">National Highway Safety Month 2025</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Secured the <strong>District 1st Prize</strong> during the prestigious National Highway Safety Month 2025 initiative; formally felicitated and received the award directly from <strong>P. Prashanthi, District Magistrate</strong>.
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3 cursor-pointer group/img" onclick="openFullscreenModal('1EkOcKxnHj57J2JuMu8ZZY3QVH-MqXu92')">
+              <div>
+                <p class="text-white font-semibold text-xs heading-font group-hover/img:text-iceLight transition-colors">District 1st Prize Award Ceremony</p>
+                <p class="text-[10px] text-iceLight heading-font flex items-center gap-1">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Tap to view full screen
+                </p>
+              </div>
+            </div>
+
+            <button onclick="navigateToHonorsItem('honors-district-prize')" class="w-full sm:w-auto px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian hover:shadow-[0_0_15px_rgba(56,189,248,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer heading-font">
+              <i data-lucide="trophy" class="w-4 h-4 text-iceLight group-hover:text-obsidian transition-colors"></i>
+              <span>View District 1st Prize Commendation</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </button>
+          </div>
+
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>Presented by P. Prashanthi, District Magistrate</span>
+            <span class="text-iceLight font-medium">Ceremony Felicitation</span>
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                State Certificate
+              </span>
+              <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Government of Andhra Pradesh (D.A.P.C.U.)</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Received an official Commendation Certificate from the <strong>Department of D.A.P.C.U., Government of Andhra Pradesh</strong>, honoring active public service, civic dedication, and institutional contributions.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Dept. of D.A.P.C.U., Govt. of Andhra Pradesh
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                World Record
+              </span>
+              <i data-lucide="globe" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Yoga Andhra 2025 Guinness World Record</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Honored with an official participation certificate under the monumental <strong>Yoga Andhra 2025 Guinness World Record</strong> initiative, acknowledging disciplined contribution to the state-wide health record event.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Guinness World Record Official Initiative
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Published Textbook &amp; Copyright
+              </span>
+              <i data-lucide="book-open" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">LSTM-Based Deep Learning Approach for Sentiment Classification of Flipkart Reviews</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Authored and published a textbook following the completion of the 4th-semester capstone project, registered with an official <strong>ISBN</strong>, completed full <strong>copyright</strong> registration, and achieved direct reader/book orders.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>ISBN Registered • Full Copyright</span>
+            <span class="text-gold font-medium">Direct Orders</span>
+          </div>
+        </div>
+
+        <!-- 6. Gut Analysis of Fish Using Silver Nanoparticles (Ice Blue) -->
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Published Research • Nano-Biotechnology
+              </span>
+              <i data-lucide="microscope" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Gut Analysis of Fish Using Silver Nanoparticles</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Sole-authored peer-reviewed research analyzing the biological interactions of 1–100 nm silver nanoparticles (AgNPs) on the gastrointestinal ecosystem of <em>Danio rerio</em> (Zebrafish), published in <strong>IJSREM</strong> (Vol. 10, Issue 09, Sep 2026; DOI: 10.55041/IJSREM67299).
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>IJSREM • Sole Author</span>
+            <span class="text-iceLight font-medium">Peer-Reviewed</span>
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                1st Prize • Library Week
+              </span>
+              <i data-lucide="trophy" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">National Library Week Celebrations — 1st Prize</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Awarded <strong>1st Prize</strong> during the <strong>National Library Week Celebrations</strong> held in November at <strong>Government Degree College, Kovvur</strong>, recognizing proactive participation, collaborative team spirit, and decisive leadership in guiding the group to first-place victory.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>Government Degree College, Kovvur • November</span>
+            <span class="text-gold font-medium">Group Victory • 1st Prize</span>
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                NPTEL Online Certification (Elite)
+              </span>
+              <i data-lucide="bar-chart-2" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Business Analytics and Data Mining Modeling using R</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Successfully completed the 12-week <strong>NPTEL Online Certification</strong> course (Elite, 4 credits recommended) in <strong>Business Analytics and Data Mining Modeling using R</strong> (Jan–Apr 2026; Roll No: NPTEL26MG64S464100341).
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            NPTEL / SWAYAM (IIT Roorkee &amp; CEC)
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                NPTEL Online Certification (Elite)
+              </span>
+              <i data-lucide="cpu" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Business Analytics &amp; Text Mining Modeling using Python</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Successfully completed the 8-week <strong>NPTEL Online Certification</strong> course (Elite) in <strong>Business Analytics &amp; Text Mining Modeling using Python</strong> (Jul–Sep 2025, funded by MoE, Govt. of India; Roll No: NPTEL25MG88S445600166).
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            NPTEL / SWAYAM (MoE, Govt. of India)
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                SWAYAM Online Course Certification
+              </span>
+              <i data-lucide="shield" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Digital Forensics</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Awarded <strong>SWAYAM Online Course Certification</strong> for completing the 4-credit <strong>Digital Forensics</strong> course in the proctored examination held on 13-12-2025 (issued 21/01/2026; Roll No: AP17010882), offered by <strong>Uttarakhand Open University, Haldwani</strong>.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            SWAYAM • Uttarakhand Open University
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                SWAYAM Online Course Certification
+              </span>
+              <i data-lucide="file-spreadsheet" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">HR Analytics using Excel</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the three-credit <strong>SWAYAM Online Course Certification</strong> in <strong>HR Analytics using Excel</strong> (January 2025 Semester; proctored exam on 17 May 2025; issued 09/07/2025), offered by <strong>Dayananda Sagar Institutions, Bengaluru</strong> (Roll No: AP13000011).
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            SWAYAM • Dayananda Sagar Institutions
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Certificate of Completion
+              </span>
+              <i data-lucide="book-open" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">English XII Part- I</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the online course <strong>English XII Part- I</strong> during Cycle-16 on the <strong>SWAYAM</strong> platform (September 2025 to March 2026), offered by <strong>NCERT</strong> (National Council of Educational Research and Training, CIET-NCERT).
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            SWAYAM • NCERT (Ministry of Education)
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Certificate for Skill Competency
+              </span>
+              <i data-lucide="briefcase" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Office Assistant (NCrF/NSQF Level 3)</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Successfully cleared assessment in the <strong>Office Assistant</strong> job role (270 Hrs duration; 9 credits; NCrF/NSQF Level 3) at Training Centre <strong>GDC, Kovvur</strong> (East Godavari, Andhra Pradesh; issued 25.04.2024; Certificate No: ADAPA002506882-013420) under <strong>NCVET</strong>, <strong>PMKVY</strong>, and <strong>MEPSC</strong>.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            NCVET • PMKVY • MEPSC (GDC, Kovvur)
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Skill Certificate (NSQF Level - 4)
+              </span>
+              <i data-lucide="database" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Domestic Data Entry Operator (QP No. SSC/Q2212)</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Successfully cleared assessment for the job role of <strong>Domestic Data Entry Operator</strong> (QP No. SSC/Q2212; National Skill Qualification Framework Level – 4; issued in Guntur on 23-06-2023; Certificate No: APSSDC/SH/2022-2023/EG/GDC/DDEO/06387) under <strong>Skill AP (APSSDC)</strong> and <strong>Skill India</strong>.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Skill AP (APSSDC) • Skill India
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Mandal Level Highest Score
+              </span>
+              <i data-lucide="star" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Wadhwani Foundation &amp; APSSDC Recognition</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Awarded prestigious recognition under APSSDC for achieving the <strong>Highest Score at the Mandal Level</strong> in the professional Employability Skills Program conducted by the Wadhwani Foundation.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Wadhwani Foundation &amp; APSSDC Partnership
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Silver Starred Award
+              </span>
+              <i data-lucide="sparkles" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">21st Century Employability Skills Certificate</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Bestowed with the coveted <strong>Silver Starred Certificate</strong> from the Wadhwani Foundation in recognition of outstanding performance, leadership readiness, and proficiency across 21st-century workplace competencies.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Wadhwani Foundation Employability Initiative
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Certificate of Completion – Basic
+              </span>
+              <i data-lucide="award" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">21st Century Employability Skills Program – Basic</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed 70 hours of training in the <strong>21st Century Employability Skills Program – Intermediate at the Basic Level</strong> offered by <strong>Wadhwani Foundation</strong> in association with <strong>APSSDC</strong> (Skill AP) on October 05, 2025.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Wadhwani Foundation &amp; APSSDC
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Certificate of Completion
+              </span>
+              <i data-lucide="check-circle" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">21st Century Core Employability Skills Program</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the competencies and modules under <strong>Wadhwani Opportunity’s 21st Century Core Employability Skills Program</strong> in partnership with <strong>Skill AP (APSSDC)</strong>.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Skill AP (APSSDC) &amp; Wadhwani Foundation
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Certificate of Completion
+              </span>
+              <i data-lucide="palette" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Design Fundamentals with AI – Adobe</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the course <strong>Design Fundamentals with AI – Adobe</strong> offered by <strong>Adobe</strong> via Passport to Earning (Generation Unlimited / YuWaah! &amp; UNICEF) on April 06, 2026.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Adobe &amp; UNICEF YuWaah!
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Energy Literacy Training
+              </span>
+              <i data-lucide="zap" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Energy Literacy Training Certificate</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the 12-module <strong>Energy Literacy Training</strong> program offered by <strong>Energy Swaraj Foundation</strong> (supported by Adani; signed by Prof. Chetan Singh Solanki) on 30 Oct 2025, covering energy generation, carbon footprint reduction, carbon neutrality, and solar energy adoption.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Energy Swaraj Foundation (Honor Code: E8A6-903C-E34B-F872)
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Diploma Certificate
+              </span>
+              <i data-lucide="monitor" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Diploma in Computer Application</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the <strong>Diploma in Computer Application</strong> course at <strong>Arjun Computer Institute of Technologies, Kovvur</strong> (training period 30-03-2019 to 08-06-2019; Admin No: ACIT - 0373), issued by Ganesh Karthikeya Educational and Welfare Society.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Arjun Computer Institute of Technologies, Kovvur
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Course Certificate
+              </span>
+              <i data-lucide="terminal" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">C – Language</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the <strong>C – Language</strong> course at <strong>Arjun Computer Institute of Technologies, Kovvur</strong> (training period 30-01-2020 to 10-03-2020; Admin No: ACIT - 0612), issued by Ganesh Karthikeya Educational and Welfare Society.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Arjun Computer Institute of Technologies, Kovvur
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Course Certificate
+              </span>
+              <i data-lucide="layout" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Desktop Publishing</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Completed the <strong>Desktop Publishing</strong> course at <strong>Arjun Computer Institute of Technologies, Kovvur</strong> (training period 15-02-2023 to 27-05-2023; Admin No: ACIT - 01072), issued by Ganesh Karthikeya Educational and Welfare Society.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Arjun Computer Institute of Technologies, Kovvur
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Elected Leadership
+              </span>
+              <i data-lucide="users" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Class Representative (M.Sc. Computer Science)</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Unanimously elected as the <strong>Class Representative</strong> during M.Sc. Computer Science at Government College (Autonomous), Rajahmundry, recognized for exceptional coordination between student bodies and academic faculty.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Government College (Autonomous), Rajahmundry
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Merit Certificate • Cultural &amp; Literary
+              </span>
+              <i data-lucide="award" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Bhagavad Gita Sloka Recitation Competition — ISKCON</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Awarded an official Certificate of Merit by the <strong>ISKCON Temple Trust</strong> during Class 5 for achieving the <strong>Highest Sloka Recitation Count</strong> among participants in the Bhagavad Gita Sloka Recitation Competition, demonstrating exceptional memory, discipline, and oratorical clarity.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font flex items-center justify-between">
+            <span>ISKCON Temple Trust</span>
+            <span class="text-gold font-medium">Highest Sloka Recitation</span>
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-ice/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/10 px-2.5 py-0.5 rounded-full border border-ice/30 heading-font">
+                Certificate of Appreciation
+              </span>
+              <i data-lucide="heart-handshake" class="w-4 h-4 text-iceLight"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Certificate of Appreciation — NTR Memorial Trust</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Awarded a Certificate of Appreciation by <strong>NTR Memorial Trust Blood Centres</strong> (signed by Smt. Nara Bhuvaneswari, Managing Trustee) on 19-09-2025 at Priyanka Gardens, Rajahmundry, in recognition of noble blood donation service supporting critical medical care.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            NTR Memorial Trust Blood Centres
+          </div>
+        </div>
+
+        <div class="bg-cardBg p-5 rounded-xl border border-slate-800 hover:border-gold/40 transition-all flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+                Digital Engineering
+              </span>
+              <i data-lucide="code" class="w-4 h-4 text-gold"></i>
+            </div>
+            <h3 class="heading-font text-white text-[18px] font-bold">Personal Portfolio Architecture</h3>
+            <p class="justified-text text-[13px] text-slate-300 leading-relaxed border-t border-slate-800/80 pt-2">
+              Architected and engineered a comprehensive, responsive executive portfolio platform adhering to high aesthetic standards, interactive modular tab architecture, and luxury design tokens.
+            </p>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 text-[10px] text-slate-400 heading-font">
+            Independent Technical Project
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ================= TAB 6: CONTACT ================= -->
-    <section id="content-contact" class="tab-content hidden space-y-6">
+    <section id="content-contact" class="tab-content hidden space-y-8">
       <div class="border-b border-slate-800 pb-3">
-        <h2 class="heading-font text-2xl md:text-3xl text-white font-semibold">Executive Contact</h2>
-        <p class="text-xs text-slate-400 mt-1 heading-font">Direct channels for strategic inquiries</p>
+        <h2 class="heading-font text-2xl md:text-3xl text-white font-semibold">Executive Contact &amp; Engagement</h2>
+        <p class="text-xs text-slate-400 mt-1 heading-font">Direct corporate channels for strategic inquiries and professional opportunities</p>
       </div>
-      <div class="bg-cardBg p-6 rounded-2xl border border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div class="p-4 rounded-xl bg-deepNavy border border-slate-800 text-white heading-font col-span-1 sm:col-span-2">Name: Pilli Lalith Sriharsha</div>
-        <a href="tel:+919493471854" class="p-4 rounded-xl bg-deepNavy border border-slate-800 hover:border-gold/50 text-white heading-font">Phone: +91 94934 71854</a>
-        <a href="mailto:lalithsriharsha272@gmail.com" class="p-4 rounded-xl bg-deepNavy border border-slate-800 hover:border-ice/50 text-iceLight heading-font">Email: lalithsriharsha272@gmail.com</a>
+
+      <div class="max-w-5xl mx-auto bg-cardBg p-6 md:p-8 rounded-2xl border border-slate-800/90 shadow-2xl space-y-6">
+        <!-- Identity Summary Header -->
+        <div class="space-y-2 border-b border-slate-800/80 pb-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="heading-font text-2xl text-white font-bold tracking-wide">Pilli Lalith Sriharsha</h3>
+            <span class="text-[11px] text-gold bg-gold/10 px-3 py-1 rounded-full border border-gold/30 heading-font font-medium">
+              Available for Strategic Roles
+            </span>
+          </div>
+          <p class="text-xs md:text-sm text-gold font-medium heading-font">
+            Facility Manager | Admin &amp; Customer Support Executive | Quality Analyst (ITV) &amp; Payroll Processor
+          </p>
+          <div class="flex items-center space-x-2 text-xs text-slate-400 pt-1">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-iceLight inline"></i>
+            <span class="heading-font text-[11px]">Kovvur / Rajahmundry, Andhra Pradesh, India</span>
+          </div>
+        </div>
+
+        <!-- Interactive Engagement Grid (3x2) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-1">
+          <!-- 1. Direct Phone Dialer Card -->
+          <div class="bg-deepNavy/80 p-4 rounded-xl border border-slate-800 hover:border-gold/50 transition-all flex flex-col justify-between space-y-4 group">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-gold/40 flex items-center justify-center text-gold group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[9px] uppercase tracking-wider font-bold text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  Tap to Dial
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 block heading-font">Primary Phone</span>
+              <p class="text-white font-medium text-sm tracking-wide group-hover:text-gold transition-colors select-all heading-font">
+                +91 94934 71854
+              </p>
+            </div>
+            <a href="tel:+919493471854" class="w-full text-center py-2 px-3 rounded-lg text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian transition-all shadow-[0_0_10px_rgba(212,175,55,0.2)] flex items-center justify-center space-x-1.5 heading-font">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+              <span>Call Now</span>
+            </a>
+          </div>
+
+          <!-- 2. Direct Mail Composer Card -->
+          <div class="bg-deepNavy/80 p-4 rounded-xl border border-slate-800 hover:border-ice/50 transition-all flex flex-col justify-between space-y-4 group">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-ice/40 flex items-center justify-center text-iceLight group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(56,189,248,0.2)]">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[9px] uppercase tracking-wider font-bold text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">
+                  Tap to Write
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 block heading-font">Official Email</span>
+              <p class="text-white font-medium text-[11.5px] leading-snug tracking-normal group-hover:text-iceLight transition-colors break-all select-all heading-font">
+                lalithsriharsha272@gmail.com
+              </p>
+            </div>
+            <a href="mailto:lalithsriharsha272@gmail.com?subject=Strategic%20Opportunity%20Inquiry%20-%20P.%20Lalith%20Sriharsha&body=Dear%20Sriharsha%2C%0A%0AWe%20would%20like%20to%20connect%20regarding%20an%20executive%20opportunity..." class="w-full text-center py-2 px-3 rounded-lg text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian transition-all shadow-[0_0_10px_rgba(56,189,248,0.2)] flex items-center justify-center space-x-1.5 heading-font">
+              <i data-lucide="send" class="w-3.5 h-3.5"></i>
+              <span>Compose Mail</span>
+            </a>
+          </div>
+
+          <!-- 3. LinkedIn Official Profile Card -->
+          <div class="bg-deepNavy/80 p-4 rounded-xl border border-slate-800 hover:border-gold/50 transition-all flex flex-col justify-between space-y-4 group">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-gold/40 flex items-center justify-center text-gold group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                  <svg class="w-4 h-4 fill-current text-[#0A66C2] group-hover:text-gold transition-colors" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.68 1.68 0 1 0 0-3.36 1.68 1.68 0 0 0 0 3.36M7.85 18.5V10.13H5.06v8.37h2.79z"/>
+                  </svg>
+                </div>
+                <span class="text-[9px] uppercase tracking-wider font-bold text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  Professional Link
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 block heading-font">LinkedIn Network</span>
+              <p class="text-white font-medium text-[11.5px] leading-snug tracking-normal group-hover:text-gold transition-colors break-all heading-font">
+                in/pilli-lalith-sriharsha
+              </p>
+            </div>
+            <a href="https://www.linkedin.com/in/pilli-lalith-sriharsha-5a9780305" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2 px-3 rounded-lg text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian transition-all shadow-[0_0_10px_rgba(212,175,55,0.2)] flex items-center justify-center space-x-1.5 heading-font">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.68 1.68 0 1 0 0-3.36 1.68 1.68 0 0 0 0 3.36M7.85 18.5V10.13H5.06v8.37h2.79z"/>
+              </svg>
+              <span>View Profile ↗</span>
+            </a>
+          </div>
+
+          <!-- 4. Official Website Card -->
+          <div class="bg-deepNavy/80 p-4 rounded-xl border border-slate-800 hover:border-ice/50 transition-all flex flex-col justify-between space-y-4 group">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-ice/40 flex items-center justify-center text-iceLight group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(56,189,248,0.2)]">
+                  <i data-lucide="globe" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[9px] uppercase tracking-wider font-bold text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">
+                  Web Portal
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 block heading-font">Official Website</span>
+              <p class="text-white font-medium text-[11.5px] leading-snug tracking-normal group-hover:text-iceLight transition-colors break-all heading-font">
+                sites.google.com/view/lalith-sriharsha
+              </p>
+            </div>
+            <a href="https://sites.google.com/view/lalith-sriharsha/home" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2 px-3 rounded-lg text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian transition-all shadow-[0_0_10px_rgba(56,189,248,0.2)] flex items-center justify-center space-x-1.5 heading-font">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              <span>Visit Website ↗</span>
+            </a>
+          </div>
+
+          <!-- 5. YouTube Channel Card -->
+          <div class="bg-deepNavy/80 p-4 rounded-xl border border-slate-800 hover:border-gold/50 transition-all flex flex-col justify-between space-y-4 group">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-gold/40 flex items-center justify-center text-gold group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </div>
+                <span class="text-[9px] uppercase tracking-wider font-bold text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/30 heading-font">
+                  MEDIA CHANNEL
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 block heading-font">YouTube Channel</span>
+              <p class="text-white font-medium text-[11.5px] leading-snug tracking-normal group-hover:text-gold transition-colors break-all heading-font">
+                @lalith_ambika_creations
+              </p>
+            </div>
+            <a href="https://www.youtube.com/@lalith_ambika_creations" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2 px-3 rounded-lg text-xs font-semibold bg-gold/15 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian transition-all shadow-[0_0_10px_rgba(212,175,55,0.2)] flex items-center justify-center space-x-1.5 heading-font">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              <span>Visit Channel ↗</span>
+            </a>
+          </div>
+
+          <!-- 6. Instagram Card -->
+          <div class="bg-deepNavy/80 p-4 rounded-xl border border-slate-800 hover:border-ice/50 transition-all flex flex-col justify-between space-y-4 group">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-ice/40 flex items-center justify-center text-iceLight group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(56,189,248,0.2)]">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </div>
+                <span class="text-[9px] uppercase tracking-wider font-bold text-iceLight bg-ice/10 px-2 py-0.5 rounded border border-ice/30 heading-font">
+                  SOCIAL PROFILE
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 block heading-font">Instagram</span>
+              <p class="text-white font-medium text-[11.5px] leading-snug tracking-normal group-hover:text-iceLight transition-colors break-all heading-font">
+                @_lalith_ambika_2808_
+              </p>
+            </div>
+            <a href="https://www.instagram.com/_lalith_ambika_2808_?avpt=MWIxMGVtY3h1Mzlkaw==" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2 px-3 rounded-lg text-xs font-semibold bg-ice/15 text-iceLight border border-ice/40 hover:bg-ice hover:text-obsidian transition-all shadow-[0_0_10px_rgba(56,189,248,0.2)] flex items-center justify-center space-x-1.5 heading-font">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              <span>Follow Profile ↗</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- ================= FOOTER ================= -->
   <footer class="mt-auto border-t border-slate-800/80 bg-deepNavy/60 py-6">
     <div class="max-w-6xl w-full mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
       <div class="flex items-center space-x-2">
-        <span class="heading-font text-white font-bold tracking-wider">Pilli Lalith Sriharsha</span>
+        <span class="heading-font text-white font-bold tracking-wider">P. L. Sriharsha</span>
         <span>•</span>
         <span class="heading-font text-slate-300 font-bold italic">Luxurious Profile Portfolio</span>
       </div>
@@ -608,100 +1755,201 @@
     </div>
   </footer>
 
-  <!-- FULLSCREEN MODAL -->
-  <div id="fullscreen-modal" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-md hidden flex-col items-center justify-center p-2 sm:p-4" onclick="closeFullscreenModal()">
-    <button onclick="closeFullscreenModal()" class="absolute top-4 right-4 z-[101] text-white hover:text-gold bg-slate-900/80 border border-gold/40 p-2.5 rounded-full cursor-pointer" aria-label="Close Fullscreen View">
+  <!-- FULLSCREEN RESPONSIVE IMAGE MODAL -->
+  <div id="fullscreen-modal" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-md hidden flex-col items-center justify-center p-2 sm:p-4 transition-all duration-300" onclick="closeFullscreenModal()">
+    <button onclick="closeFullscreenModal()" class="absolute top-4 right-4 z-[101] text-white hover:text-gold bg-slate-900/80 hover:bg-slate-800 border border-gold/40 p-2.5 rounded-full shadow-2xl transition-all cursor-pointer" aria-label="Close Fullscreen View">
       <i data-lucide="x" class="w-6 h-6"></i>
     </button>
     <div class="relative w-full h-full max-w-7xl max-h-[92vh] flex items-center justify-center p-1" onclick="event.stopPropagation()">
-      <img id="fullscreen-modal-img" src="" alt="Full Screen View" class="max-w-full max-h-full object-contain rounded-xl border border-gold/30" referrerpolicy="no-referrer" />
+      <img
+        id="fullscreen-modal-img"
+        src=""
+        alt="Full Screen View"
+        class="max-w-full max-h-full object-contain rounded-xl shadow-[0_0_50px_rgba(212,175,55,0.35)] border border-gold/30"
+        referrerpolicy="no-referrer"
+      />
     </div>
   </div>
 
-  <!-- EVENT GALLERY MODAL -->
-  <div id="event-gallery-modal" class="fixed inset-0 z-[90] bg-obsidian/98 backdrop-blur-xl hidden flex-col overflow-y-auto">
-    <div class="sticky top-0 z-10 bg-obsidian/95 border-b border-slate-800/90 px-4 sm:px-8 py-4 flex items-center justify-between">
-      <div>
-        <h2 id="gallery-event-title" class="heading-font text-white font-bold text-base sm:text-lg">Ceremonial Event Moments Archive</h2>
-        <p id="gallery-event-subtitle" class="text-[11px] text-goldLight heading-font">Official Photographic Documentation</p>
+  <!-- DEDICATED CEREMONIAL EVENT GALLERY ARCHIVE -->
+  <div id="event-gallery-modal" class="fixed inset-0 z-[90] bg-obsidian/98 backdrop-blur-xl hidden flex-col overflow-y-auto transition-all duration-500">
+    <!-- Gallery Top Header Bar -->
+    <div class="sticky top-0 z-10 bg-obsidian/95 border-b border-slate-800/90 px-4 sm:px-8 py-4 flex items-center justify-between backdrop-blur-md">
+      <div class="flex items-center space-x-3">
+        <div class="w-9 h-9 rounded-xl border border-gold/50 bg-gold/10 flex items-center justify-center text-gold shadow-[0_0_12px_rgba(212,175,55,0.25)]">
+          <i data-lucide="film" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h2 id="gallery-event-title" class="heading-font text-white font-bold text-base sm:text-lg tracking-wide">Ceremonial Event Moments Archive</h2>
+          <p id="gallery-event-subtitle" class="text-[11px] text-goldLight heading-font tracking-wide">Exclusive Photographic Documentation &amp; Stage Commendations</p>
+        </div>
       </div>
-      <button onclick="closeEventGalleryModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-300 hover:text-white bg-slate-900 border border-slate-700 cursor-pointer heading-font">
-        ← Back to Honors
+
+      <!-- Close Button returning cleanly to Honors Tab -->
+      <button onclick="closeEventGalleryModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-300 hover:text-white bg-slate-900 border border-slate-700 hover:border-gold/60 shadow-lg hover:shadow-[0_0_15px_rgba(212,175,55,0.3)] transition-all flex items-center gap-1.5 cursor-pointer heading-font">
+        <i data-lucide="arrow-left" class="w-4 h-4 text-gold"></i>
+        <span>Back to Honors</span>
       </button>
     </div>
-    <div class="max-w-6xl w-full mx-auto px-4 sm:px-8 py-8 space-y-6">
-      <div class="bg-cardBg p-5 rounded-2xl border border-gold/30 space-y-1">
-        <span id="gallery-badge" class="text-[10px] uppercase font-bold text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">Verified Archive</span>
-        <h3 id="gallery-hero-title" class="heading-font text-white text-xl font-bold">Ceremony Moments</h3>
-        <p id="gallery-hero-description" class="text-xs text-slate-300 justified-text"></p>
+
+    <!-- Gallery Main Body -->
+    <div class="max-w-6xl w-full mx-auto px-4 sm:px-8 py-8 space-y-8">
+      <!-- Event Overview Banner -->
+      <div id="gallery-banner" class="bg-cardBg p-5 sm:p-6 rounded-2xl border border-gold/30 shadow-[0_0_30px_rgba(212,175,55,0.15)] flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="space-y-1.5 text-center md:text-left">
+          <span id="gallery-badge" class="text-[10px] uppercase font-bold tracking-wider text-gold bg-gold/10 px-2.5 py-0.5 rounded border border-gold/30 heading-font">
+            Verified Ceremonial Archive
+          </span>
+          <h3 id="gallery-hero-title" class="heading-font text-white text-xl sm:text-2xl font-bold">Annual Felicitation Ceremony Moments</h3>
+          <p id="gallery-hero-description" class="text-xs text-slate-300 leading-relaxed max-w-3xl justified-text">
+            Official photographic records of the stage honors, dignitary felicitations, and high-level ceremonial moments captured during the ceremony.
+          </p>
+        </div>
+        <div class="text-xs text-slate-400 heading-font flex items-center gap-1.5 border border-slate-800 bg-deepNavy px-3 py-1.5 rounded-lg">
+          <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
+          <span>Official Event Record</span>
+        </div>
       </div>
-      <div id="gallery-photos-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Dynamic Event Photos Grid -->
+      <div id="gallery-photos-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically via JavaScript -->
+      </div>
     </div>
   </div>
 
   <script>
-    const PORTFOLIO_VERSION = 51;
+    // Central version number used strictly for downloaded file naming (never rendered on the website UI)
+    const PORTFOLIO_VERSION = 50;
 
-    function handleImageFallback(imgEl, driveId, label) {
-      if (!imgEl.dataset.fallbackTried) {
-        imgEl.dataset.fallbackTried = '1';
-        imgEl.src = `https://drive.google.com/thumbnail?id=${driveId}&sz=w1200`;
-        return;
-      }
-      imgEl.onerror = null;
-      imgEl.src = `https://placehold.co/800x600/0c1017/D4AF37?text=${encodeURIComponent(label || 'PLS')}`;
-    }
+    const tabThemeConfig = {
+      'home': { activeText: 'text-gold', activeBg: 'bg-gold/20', activeBorder: 'border-gold/50', glow: 'shadow-[0_0_12px_rgba(212,175,55,0.3)]' },
+      'experience': { activeText: 'text-iceLight', activeBg: 'bg-ice/20', activeBorder: 'border-ice/50', glow: 'shadow-[0_0_12px_rgba(56,189,248,0.3)]' },
+      'education': { activeText: 'text-gold', activeBg: 'bg-gold/20', activeBorder: 'border-gold/50', glow: 'shadow-[0_0_12px_rgba(212,175,55,0.3)]' },
+      'honors': { activeText: 'text-gold', activeBg: 'bg-gold/20', activeBorder: 'border-gold/50', glow: 'shadow-[0_0_12px_rgba(212,175,55,0.3)]' },
+      'achievements': { activeText: 'text-iceLight', activeBg: 'bg-ice/20', activeBorder: 'border-ice/50', glow: 'shadow-[0_0_12px_rgba(56,189,248,0.3)]' },
+      'contact': { activeText: 'text-gold', activeBg: 'bg-gold/20', activeBorder: 'border-gold/50', glow: 'shadow-[0_0_12px_rgba(212,175,55,0.3)]' }
+    };
 
     function switchTab(tabId) {
-      document.querySelectorAll('.tab-content').forEach(el => {
-        el.classList.add('hidden');
-        el.classList.remove('block');
+      const contents = document.querySelectorAll('.tab-content');
+      contents.forEach(content => {
+        content.classList.add('hidden');
+        content.classList.remove('block');
       });
-      const active = document.getElementById('content-' + tabId);
-      if (active) {
-        active.classList.remove('hidden');
-        active.classList.add('block');
+
+      const activeContent = document.getElementById('content-' + tabId);
+      if (activeContent) {
+        activeContent.classList.remove('hidden');
+        activeContent.classList.add('block');
       }
+
+      const buttons = document.querySelectorAll('.nav-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove(
+          'text-gold', 'bg-gold/20', 'border-gold/50', 'shadow-[0_0_12px_rgba(212,175,55,0.3)]',
+          'text-iceLight', 'bg-ice/20', 'border-ice/50', 'shadow-[0_0_12px_rgba(56,189,248,0.3)]'
+        );
+        btn.classList.add('text-silver', 'border-transparent');
+      });
+
+      const activeBtn = document.getElementById('tab-' + tabId);
+      const theme = tabThemeConfig[tabId] || tabThemeConfig['home'];
+      if (activeBtn) {
+        activeBtn.classList.remove('text-silver', 'border-transparent');
+        activeBtn.classList.add(theme.activeText, theme.activeBg, theme.activeBorder, theme.glow);
+      }
+
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+
+    function switchTabMobile(tabId) {
+      switchTab(tabId);
+      toggleMobileMenu();
     }
 
     function openNavDrawer() {
-      document.getElementById('nav-drawer-backdrop')?.classList.remove('hidden');
-      document.getElementById('nav-drawer')?.classList.remove('translate-x-full');
+      const backdrop = document.getElementById('nav-drawer-backdrop');
+      const drawer = document.getElementById('nav-drawer');
+      if (backdrop) backdrop.classList.remove('hidden');
+      if (drawer) drawer.classList.remove('translate-x-full');
       document.body.style.overflow = 'hidden';
       if (typeof lucide !== 'undefined') lucide.createIcons();
     }
 
     function closeNavDrawer() {
-      document.getElementById('nav-drawer')?.classList.add('translate-x-full');
-      document.getElementById('nav-drawer-backdrop')?.classList.add('hidden');
-      document.body.style.overflow = '';
+      const backdrop = document.getElementById('nav-drawer-backdrop');
+      const drawer = document.getElementById('nav-drawer');
+      if (drawer) drawer.classList.add('translate-x-full');
+      if (backdrop) backdrop.classList.add('hidden');
+      const fullModal = document.getElementById('fullscreen-modal');
+      const galleryModal = document.getElementById('event-gallery-modal');
+      if ((!fullModal || fullModal.classList.contains('hidden')) && (!galleryModal || galleryModal.classList.contains('hidden'))) {
+        document.body.style.overflow = '';
+      }
     }
 
     function switchTabDrawer(tabId) {
       switchTab(tabId);
+      document.querySelectorAll('.drawer-nav-btn').forEach(btn => {
+        btn.classList.remove('text-gold', 'border-gold/50', 'shadow-[0_0_15px_rgba(212,175,55,0.18)]', 'text-iceLight', 'border-ice/50', 'shadow-[0_0_15px_rgba(56,189,248,0.18)]');
+        btn.classList.add('text-silver', 'border-slate-800/90', 'bg-[#141b29]');
+      });
+      const activeDrawerBtn = document.getElementById('drawer-tab-' + tabId);
+      if (activeDrawerBtn) {
+        activeDrawerBtn.classList.remove('text-silver', 'border-slate-800/90');
+        const isIce = (tabId === 'experience' || tabId === 'achievements');
+        if (isIce) {
+          activeDrawerBtn.classList.add('text-iceLight', 'border-ice/50', 'shadow-[0_0_15px_rgba(56,189,248,0.18)]');
+        } else {
+          activeDrawerBtn.classList.add('text-gold', 'border-gold/50', 'shadow-[0_0_15px_rgba(212,175,55,0.18)]');
+        }
+      }
       closeNavDrawer();
     }
 
-    function navigateToHonorsItem(targetId) {
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('nav-drawer');
+      if (drawer && !drawer.classList.contains('translate-x-full')) {
+        closeNavDrawer();
+      } else {
+        openNavDrawer();
+      }
+    }
+
+    function navigateToHonorsItem(targetElementId) {
       switchTab('honors');
       setTimeout(() => {
-        const el = document.getElementById(targetId);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const targetElement = document.getElementById(targetElementId);
+        if (targetElement) {
+          targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          targetElement.classList.add('ring-2', 'ring-gold', 'shadow-[0_0_25px_rgba(212,175,55,0.6)]', 'scale-[1.02]');
+          setTimeout(() => {
+            targetElement.classList.remove('ring-2', 'ring-gold', 'shadow-[0_0_25px_rgba(212,175,55,0.6)]', 'scale-[1.02]');
+          }, 2200);
+        }
       }, 150);
     }
 
-    function openFullscreenModal(driveId) {
+    function openFullscreenModal(imgSourceOrId) {
       const modal = document.getElementById('fullscreen-modal');
-      const img = document.getElementById('fullscreen-modal-img');
-      if (!modal || !img) return;
-      img.dataset.fallbackTried = '';
-      img.src = `https://lh3.googleusercontent.com/d/${driveId}`;
-      img.onerror = () => handleImageFallback(img, driveId, 'PREVIEW');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      const modalImg = document.getElementById('fullscreen-modal-img');
+      if (modal && modalImg) {
+        let targetSrc = imgSourceOrId;
+        if (!targetSrc.startsWith('http')) {
+          targetSrc = `https://lh3.googleusercontent.com/d/${imgSourceOrId}`;
+        }
+        modalImg.src = targetSrc;
+        modalImg.onerror = function() {
+          if (!this.src.includes('thumbnail')) {
+            const rawId = imgSourceOrId.replace(/https:\/\/[^/]+\/(?:d\/|thumbnail\?id=)?([^&/?]+).*/, '$1');
+            this.src = `https://drive.google.com/thumbnail?id=${rawId}&sz=w1600`;
+          }
+        };
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
     }
 
     function closeFullscreenModal() {
@@ -709,31 +1957,173 @@
       if (modal) {
         modal.classList.add('hidden');
         modal.classList.remove('flex');
-        document.body.style.overflow = '';
+        const galleryModal = document.getElementById('event-gallery-modal');
+        if (!galleryModal || galleryModal.classList.contains('hidden')) {
+          document.body.style.overflow = '';
+        }
       }
     }
 
-    const galleries = {
+    function createDriveImgUrl(id) {
+      return `https://lh3.googleusercontent.com/d/${id}`;
+    }
+
+    const eventGalleriesData = {
       'facility-manager': {
         title: 'Service Excellence Award — Event Moments Archive',
-        subtitle: 'Ravindra Bharathi, Hyderabad • June 2026',
+        subtitle: 'Annual Felicitation Ceremony • Ravindra Bharathi, Hyderabad • June 2026',
         badge: 'Annual Felicitation Archive',
         heroTitle: 'Ravindra Bharathi State Felicitation Ceremony',
-        description: 'Official stage records honoring Service Excellence in Facility Management.',
-        ids: ['1NrWRCmlwt7nr-d21S_xjfvWfsfD1SjW7', '1YXwF8dJpwfUYWbvdWlHO4-0evSBBMbS6', '1BPJM1LaAILFHARi0W0GtQ9lz6i09lpk5']
+        description: 'Comprehensive photographic record of the Service Excellence Award presented by Shri Murali Mohan Garu, under the auspices of the Shri P. V. Narasimha Rao Memorial Charitable Trust, honoring high-level facility management governance.',
+        photos: [
+          {
+            type: 'image',
+            id: '1NrWRCmlwt7nr-d21S_xjfvWfsfD1SjW7',
+            title: 'Ceremonial Moment #01',
+            caption: 'Service Excellence stage felicitation moment at Ravindra Bharathi, Hyderabad.'
+          },
+          {
+            type: 'image',
+            id: '1YXwF8dJpwfUYWbvdWlHO4-0evSBBMbS6',
+            title: 'Ceremonial Moment #02',
+            caption: 'Receiving the Service Excellence Award from Shri Murali Mohan Garu.'
+          },
+          {
+            type: 'image',
+            id: '1BPJM1LaAILFHARi0W0GtQ9lz6i09lpk5',
+            title: 'Ceremonial Moment #03',
+            caption: 'Stage commendation with dignitaries honoring facility management leadership.'
+          },
+          {
+            type: 'image',
+            id: '1HZMPMpHN98ZVogVex5iOcuHwETezm-Q3',
+            title: 'Ceremonial Moment #04',
+            caption: 'Presentation of the official commendation memento and floral honor.'
+          },
+          {
+            type: 'image',
+            id: '1fd9SZ88OQOImeV0c4j8H_oMtqlCPK-jv',
+            title: 'Ceremonial Moment #05',
+            caption: 'Ceremonial stage gathering organized by Shri P.V. Narasimha Rao Memorial Trust.'
+          },
+          {
+            type: 'image',
+            id: '1YAMORnPOarXc2QLnyRU0_yoFsZXJyo8E',
+            title: 'Ceremonial Moment #06',
+            caption: 'Distinguished guests and trust trustees presenting the annual award.'
+          },
+          {
+            type: 'image',
+            id: '1jN24XVAW_d1YNIKKw9ByggKIx3o4c11b',
+            title: 'Ceremonial Moment #07',
+            caption: 'Acknowledgement of operational excellence and infrastructure governance.'
+          },
+          {
+            type: 'image',
+            id: '1qIMrCrkFZ3-6kGUqKiVSMzzIMhrydKa5',
+            title: 'Ceremonial Moment #08',
+            caption: 'Commemorative stage interaction highlighting institutional service.'
+          },
+          {
+            type: 'image',
+            id: '1mawcW0C1qmLW6q6z6URT6u4SxdojXi3k',
+            title: 'Ceremonial Moment #09',
+            caption: 'Executive felicitation milestone captured at Ravindra Bharathi.'
+          },
+          {
+            type: 'image',
+            id: '16kUmZy182ARHx3ekcp0dcVxktrB-6OWJ',
+            title: 'Ceremonial Moment #10',
+            caption: 'Commemorative assembly celebrating service excellence in facility management.'
+          },
+          {
+            type: 'image',
+            id: '1Z2Me29ECTIBfynCbR8MjhsuMggM0IMJM',
+            title: 'Ceremonial Moment #11',
+            caption: 'Official Service Excellence award trophy, certificate, and ceremonial citation.'
+          }
+        ]
       },
       'district-prize': {
         title: 'District 1st Prize Award Ceremony Moments',
-        subtitle: 'National Road Safety Awareness Program 2025',
+        subtitle: 'National Road Safety Awareness Program 2025 • District Collectorate',
         badge: 'Government District Honor',
-        heroTitle: 'District 1st Prize Felicitation',
-        description: 'Ceremonial photographs from the East Godavari District felicitation.',
-        ids: ['14Is3j0ZjKZJ2afQJqXgtqE8pbxRgsAmf', '1L1Fs0Ub8pkEb0Qbr4noEf6qJWYJDF7wn', '1dPo23f7OFEUXJvDElPHAKKg7n1BleHic']
+        heroTitle: 'District 1st Prize Felicitation by District Magistrate',
+        description: 'Photographic and video documentation of securing the East Godavari District 1st Prize in the Elocution Competition during National Road Safety Month 2025, presented by Ms. Prasanthi, IAS, District Collector & DM.',
+        photos: [
+          {
+            type: 'video',
+            title: 'Official Ceremony Video Highlight',
+            caption: 'Live video capturing the felicitation ceremony and presentation of the District 1st Prize by District Collector Ms. Prasanthi, IAS.',
+            videoEmbedUrl: 'https://drive.google.com/file/d/1vlSgtcs47YJ1AKJRZDi9nWcCRQIdRVs5/preview'
+          },
+          {
+            type: 'image',
+            id: '14Is3j0ZjKZJ2afQJqXgtqE8pbxRgsAmf',
+            title: 'Ceremonial Moment #02',
+            caption: 'Receiving the prestigious District 1st Prize commendation on stage.'
+          },
+          {
+            type: 'image',
+            id: '1L1Fs0Ub8pkEb0Qbr4noEf6qJWYJDF7wn',
+            title: 'Ceremonial Moment #03',
+            caption: 'Stage felicitation alongside the District Collector and department dignitaries.'
+          },
+          {
+            type: 'image',
+            id: '1dPo23f7OFEUXJvDElPHAKKg7n1BleHic',
+            title: 'Ceremonial Moment #04',
+            caption: 'Presentation of the official commendation memento and certificate.'
+          },
+          {
+            type: 'image',
+            id: '1tjKw2sRsddadFrWlimXMnPSGdDBHj2D_',
+            title: 'Ceremonial Moment #05',
+            caption: 'District-wide gathering during National Road Safety Awareness Month 2025.'
+          },
+          {
+            type: 'image',
+            id: '11uoEb2qpzTER1VTt7j3xsnNp3KX_USKO',
+            title: 'Ceremonial Moment #06',
+            caption: 'Elocution award presentation acknowledging public speaking excellence.'
+          },
+          {
+            type: 'image',
+            id: '1SY8pO4wh2z5UGs7q4wEYRdzvcD1x5jyV',
+            title: 'Ceremonial Moment #07',
+            caption: 'Honored on stage by Ms. Prasanthi, IAS, District Collector & District Magistrate.'
+          },
+          {
+            type: 'image',
+            id: '12yzJDU4459Z90UtSOOZSLqIqR3ofxuA8',
+            title: 'Ceremonial Moment #08',
+            caption: 'Commemorative group portrait with administrative officers and awardees.'
+          },
+          {
+            type: 'image',
+            id: '1Tl9DhtB19Wu9Wjt7bppGf6UFaGsHGKAq',
+            title: 'Ceremonial Moment #09',
+            caption: 'Celebration of civic awareness and responsible road safety advocacy.'
+          },
+          {
+            type: 'image',
+            id: '1TDaOv2l7YS2hxe0p1VswB0dLGnSBwSmF',
+            title: 'Ceremonial Moment #10',
+            caption: 'Official felicitation ceremony milestone captured at the District Collectorate.'
+          },
+          {
+            type: 'image',
+            id: '1vEGSPnLhllJpx4aopSlBG2c_9oC8MiT3',
+            title: 'Ceremonial Moment #11',
+            caption: 'East Godavari District First Prize trophy and citation commemoration.'
+          }
+        ]
       }
     };
 
-    function openEventGalleryModal(key) {
-      const data = galleries[key] || galleries['facility-manager'];
+    function openEventGalleryModal(eventKey) {
+      const data = eventGalleriesData[eventKey] || eventGalleriesData['facility-manager'];
+
       document.getElementById('gallery-event-title').textContent = data.title;
       document.getElementById('gallery-event-subtitle').textContent = data.subtitle;
       document.getElementById('gallery-badge').textContent = data.badge;
@@ -742,16 +2132,58 @@
 
       const grid = document.getElementById('gallery-photos-grid');
       grid.innerHTML = '';
-      data.ids.forEach((id, idx) => {
+
+      data.photos.forEach((item) => {
         const card = document.createElement('div');
-        card.className = 'bg-cardBg rounded-xl border border-slate-800 overflow-hidden cursor-pointer hover:border-gold/50 transition-all';
-        card.onclick = () => openFullscreenModal(id);
-        card.innerHTML = `
-          <div class="w-full h-56 bg-black/80 overflow-hidden">
-            <img src="https://lh3.googleusercontent.com/d/${id}" alt="Moment ${idx + 1}" class="w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer" onerror="handleImageFallback(this, '${id}', 'MOMENT')" />
-          </div>
-          <div class="p-3 text-xs text-white heading-font">Ceremonial Moment #0${idx + 1}</div>
-        `;
+
+        if (item.type === 'video') {
+          card.className = 'col-span-1 sm:col-span-2 lg:col-span-3 bg-cardBg rounded-xl border border-ice/50 hover:border-ice shadow-[0_0_25px_rgba(56,189,248,0.25)] overflow-hidden flex flex-col justify-between transition-all duration-300';
+          card.innerHTML = `
+            <div class="relative w-full aspect-video bg-black/90 flex items-center justify-center">
+              <iframe
+                src="${item.videoEmbedUrl}"
+                class="w-full h-full border-0"
+                allow="autoplay; fullscreen"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="p-4 sm:p-5 flex flex-col items-start justify-between gap-2 bg-deepNavy/80 border-t border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] uppercase font-bold tracking-wider text-iceLight bg-ice/15 px-2 py-0.5 rounded border border-ice/40 heading-font flex items-center gap-1">
+                  <i data-lucide="play-circle" class="w-3 h-3 text-ice"></i> Video Record #01
+                </span>
+                <h4 class="text-white font-bold text-sm sm:text-base heading-font">${item.title}</h4>
+              </div>
+              <p class="text-xs text-slate-300 justified-text leading-relaxed font-times">${item.caption}</p>
+            </div>
+          `;
+        } else {
+          const directImgUrl = createDriveImgUrl(item.id);
+          const fallbackUrl = `https://drive.google.com/thumbnail?id=${item.id}&sz=w1000`;
+          card.className = 'bg-cardBg rounded-xl border border-slate-800 hover:border-gold/50 transition-all duration-300 overflow-hidden flex flex-col justify-between group cursor-pointer shadow-lg hover:shadow-[0_0_20px_rgba(212,175,55,0.2)]';
+          card.onclick = () => openFullscreenModal(item.id);
+          card.innerHTML = `
+            <div class="relative w-full h-56 sm:h-64 bg-black/80 overflow-hidden flex items-center justify-center">
+              <img
+                src="${directImgUrl}"
+                alt="${item.title}"
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="this.onerror=null; this.src='${fallbackUrl}';"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-100 transition-opacity flex items-end p-3">
+                <span class="text-[11px] text-goldLight flex items-center gap-1.5 bg-black/60 px-2.5 py-1 rounded-full border border-gold/30 backdrop-blur-sm heading-font">
+                  <i data-lucide="maximize-2" class="w-3 h-3 text-gold"></i> Tap to expand
+                </span>
+              </div>
+            </div>
+            <div class="p-4 space-y-1.5">
+              <h4 class="text-white font-bold text-sm heading-font group-hover:text-gold transition-colors">${item.title}</h4>
+              <p class="text-xs text-slate-400 justified-text leading-relaxed font-times">${item.caption}</p>
+            </div>
+          `;
+        }
         grid.appendChild(card);
       });
 
@@ -759,6 +2191,10 @@
       modal.classList.remove('hidden');
       modal.classList.add('flex');
       document.body.style.overflow = 'hidden';
+
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
     }
 
     function closeEventGalleryModal() {
@@ -772,14 +2208,46 @@
 
     window.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        closeFullscreenModal();
-        closeEventGalleryModal();
-        closeNavDrawer();
+        const fullModal = document.getElementById('fullscreen-modal');
+        const galleryModal = document.getElementById('event-gallery-modal');
+        const drawer = document.getElementById('nav-drawer');
+        if (fullModal && !fullModal.classList.contains('hidden')) {
+          closeFullscreenModal();
+        } else if (galleryModal && !galleryModal.classList.contains('hidden')) {
+          closeEventGalleryModal();
+        } else if (drawer && !drawer.classList.contains('translate-x-full')) {
+          closeNavDrawer();
+        }
       }
     });
 
+    // Direct Website Code Downloader Function using PORTFOLIO_VERSION
+    function downloadWebsiteCode(versionNum = PORTFOLIO_VERSION) {
+      try {
+        const cleanVersion = Number.isInteger(versionNum) && versionNum > 0 ? versionNum : PORTFOLIO_VERSION;
+        const fileName = `luxury profile V_${cleanVersion}.html`;
+        const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.style.display = 'none';
+        a.href = url;
+        a.setAttribute('download', fileName);
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => {
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        }, 100);
+      } catch (err) {
+        console.error('Failed to download portfolio file:', err);
+      }
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
-      if (typeof lucide !== 'undefined') lucide.createIcons();
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
     });
   </script>
 </body>
